@@ -27,6 +27,7 @@
     "krankenhaussozialdienst",
     "krankenversicherung",
     "medikationsplan",
+    "medizinische-begriffe",
     "neu",
     "nutzungspflicht",
     "rechtsverkehr-in-deutschland",
@@ -54,7 +55,7 @@
     }
   ],
   "pageid": 39295,
-  "revid": 66078,
+  "revid": 66942,
   "sections": [
     {
       "decisions": [],
@@ -73,7 +74,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- digitale Barrierefreiheit, Assistenzleistungen\n- IT-Sicherheit, Datenschutz, Interoperabilität, Software\n- Rechtsverkehr in Deutschland, Forensik\n- elektronischer Identitätsnachweis\n- Medikationsplan, Checkliste für Arztgespräche, Arztzeugnis, Schweigepflicht\n- e-Rechnung, Nutzungspflicht\n- Was ist neu?\n- Gesundheitsdatennutzungsgesetz, Geheimhaltungspflicht\n- Krankenhaussozialdienst"
+      "text": "- digitale Barrierefreiheit, Assistenzleistungen\n- IT-Sicherheit, Datenschutz, Interoperabilität, Software\n- Rechtsverkehr in Deutschland, Forensik\n- elektronischer Identitätsnachweis\n- Medikationsplan, Medizinische Begriffe, Checkliste für Arztgespräche, Arztzeugnis, Schweigepflicht\n- e-Rechnung, Nutzungspflicht\n- Was ist neu?\n- Gesundheitsdatennutzungsgesetz, Geheimhaltungspflicht\n- Krankenhaussozialdienst"
     },
     {
       "decisions": [],
@@ -85,7 +86,7 @@
     }
   ],
   "slug": "e-rezept",
-  "timestamp": "2026-07-19T14:45:22Z",
+  "timestamp": "2026-11-29T13:11:18Z",
   "title": "E-Rezept",
   "wikipedia_links": []
 }

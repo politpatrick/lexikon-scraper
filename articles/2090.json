@@ -87,7 +87,7 @@
     }
   ],
   "pageid": 2090,
-  "revid": 66909,
+  "revid": 66937,
   "sections": [
     {
       "decisions": [],
@@ -170,11 +170,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "-Medizinische Begriffe\n-MDK-Gutachten\n-Vulnerabilität, Betreuungsbehörde, Selbstverwaltung der deutschen Gemeinden\n-Unterstützungspflicht, Gesamtplanverfahren, Assistenzleistungen\n-Was ist neu?\n-Gesundheitsdatennutzungsgesetz, Begleitforschung\n-Interoperabilität\n-digitale Barrierefreiheit, e-Rezept, elektronische Patientenakte, Medikationsplan\n-Selbstbestimmung, Arbeitsvertrag\n-Amtspflichtverletzung"
+      "text": "-Medizinische Begriffe\n-MDK-Gutachten, Altenheim\n-Vulnerabilität, Betreuungsbehörde, Selbstverwaltung der deutschen Gemeinden\n-Unterstützungspflicht, Gesamtplanverfahren, Assistenzleistungen\n-Was ist neu?\n-Gesundheitsdatennutzungsgesetz, Begleitforschung\n-Interoperabilität\n-digitale Barrierefreiheit, e-Rezept, elektronische Patientenakte, Medikationsplan\n-Selbstbestimmung, Arbeitsvertrag\n-Amtspflichtverletzung"
     }
   ],
   "slug": "pflegeversicherung",
-  "timestamp": "2026-11-20T10:13:50Z",
+  "timestamp": "2026-11-28T15:01:52Z",
   "title": "Pflegeversicherung",
   "wikipedia_links": []
 }

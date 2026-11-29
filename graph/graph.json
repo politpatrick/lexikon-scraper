@@ -96390,6 +96390,13 @@
       "relation": "links_to",
       "source": "art:altenheim",
       "source_file": "articles/2092.json",
+      "target": "art:gesetzliche-vertretung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:altenheim",
+      "source_file": "articles/2092.json",
       "target": "art:gesetzlicher-vertreter"
     },
     {
@@ -132370,6 +132377,13 @@
       "relation": "links_to",
       "source": "art:medikationsplan",
       "source_file": "articles/39277.json",
+      "target": "art:medizinische-begriffe"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:medikationsplan",
+      "source_file": "articles/39277.json",
       "target": "art:natürlicher-wille"
     },
     {
@@ -138377,6 +138391,13 @@
       "source": "art:e-rezept",
       "source_file": "articles/39295.json",
       "target": "art:medikationsplan"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:e-rezept",
+      "source_file": "articles/39295.json",
+      "target": "art:medizinische-begriffe"
     },
     {
       "confidence": "EXTRACTED",

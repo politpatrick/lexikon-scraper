@@ -34,6 +34,7 @@
     "interoperabilität",
     "it-sicherheit",
     "krankenversicherung",
+    "medizinische-begriffe",
     "natürlicher-wille",
     "notfalldaten",
     "nutzungspflicht",
@@ -124,7 +125,7 @@
     }
   ],
   "pageid": 39277,
-  "revid": 66079,
+  "revid": 66941,
   "sections": [
     {
       "decisions": [],
@@ -167,11 +168,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Datenschutz, IT-Sicherheit, Zugriffsrecht, Software\n- Personalausweis, Personenstand\n- Selbstbestimmung\n- elektronische Patientenakte, e-Rechnung, Nutzungspflicht\n- Gesundheitsdatennutzungsgesetz\n- natürlicher Wille\n- Angehörigenvertretungsrecht\n- Grundrechte, Diskriminierungsverbot\n- Digitale Barrierefreiheit, Notfalldaten\n- E-Rezept\n- Heilbehandlung, Checkliste für Arztgespräche, Informationspflicht\n- Dokumentationspflicht\n- Psychisch-Kranken-Gesetz\n- Einwilligungsfähigkeit\n- Genehmigung der Heilbehandlung\n- Zwangsbehandlung\n- Gesundheitssorge, Checkliste Gesundheitssorge\n- Erörterungsgespräch\n- Patientenverfügung\n- Arztzeugnis\n- Sachverständigengutachten, Forensik\n- Sachkundenachweis"
+      "text": "- Datenschutz, IT-Sicherheit, Zugriffsrecht, Software\n- Personalausweis, Personenstand\n- Selbstbestimmung\n- elektronische Patientenakte, e-Rechnung, Nutzungspflicht\n- Gesundheitsdatennutzungsgesetz\n- natürlicher Wille\n- Angehörigenvertretungsrecht\n- Grundrechte, Diskriminierungsverbot\n- Digitale Barrierefreiheit, Notfalldaten\n- E-Rezept, Medizinische Begriffe\n- Heilbehandlung, Checkliste für Arztgespräche, Informationspflicht\n- Dokumentationspflicht\n- Psychisch-Kranken-Gesetz\n- Einwilligungsfähigkeit\n- Genehmigung der Heilbehandlung\n- Zwangsbehandlung\n- Gesundheitssorge, Checkliste Gesundheitssorge\n- Erörterungsgespräch\n- Patientenverfügung\n- Arztzeugnis\n- Sachverständigengutachten, Forensik\n- Sachkundenachweis"
     }
   ],
   "slug": "medikationsplan",
-  "timestamp": "2026-07-19T14:47:12Z",
+  "timestamp": "2026-11-29T13:09:34Z",
   "title": "Medikationsplan",
   "wikipedia_links": []
 }

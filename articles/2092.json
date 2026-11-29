@@ -563,6 +563,7 @@
     "freibetrag",
     "genehmigungspflichten",
     "geschäftsfähigkeit",
+    "gesetzliche-vertretung",
     "gesetzlicher-vertreter",
     "gesundheitliche-versorgungsplanung",
     "gesundheitssorge",
@@ -1006,7 +1007,7 @@
     }
   ],
   "pageid": 2092,
-  "revid": 66482,
+  "revid": 66938,
   "sections": [
     {
       "decisions": [],
@@ -1396,7 +1397,7 @@
     }
   ],
   "slug": "altenheim",
-  "timestamp": "2026-10-28T13:58:13Z",
+  "timestamp": "2026-11-28T15:04:12Z",
   "title": "Altenheim",
   "wikipedia_links": [
     "de:Allgemeinverfügung"
