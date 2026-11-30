@@ -62,6 +62,7 @@
     "http://www.amazon.de/exec/obidos/ASIN/3846213101/internetsevon-21",
     "http://www.bverfg.de/entscheidungen/rk20081010_1bvr141508.html",
     "http://www.taz.de/Debatte-Unterbringung-in-der-Psychiatrie/!103406/",
+    "https://www.lexikon-betreuungsrecht.de/Vulnerabilität#geistliche_Seelsorge",
     "https://www.recht.bund.de/bgbl/1/2024/206/VO"
   ],
   "images": [],
@@ -126,6 +127,7 @@
     "verfahrensfähigkeit",
     "vertretung-gegenüber-behörden",
     "vorsorgevollmacht",
+    "vulnerabilität",
     "wahlrecht",
     "wohnungsauflösung",
     "zwangsbehandlung"
@@ -304,7 +306,7 @@
     }
   ],
   "pageid": 1666,
-  "revid": 66702,
+  "revid": 66945,
   "sections": [
     {
       "decisions": [],
@@ -349,7 +351,7 @@
         "Das Recht auf selbstbestimmtes Leben auch für Menschen mit Behinderungen",
         "Der Betreuer hat die Wünsche des oder der Betreuten festzustellen"
       ],
-      "text": "Die Betreuertätigkeit soll die Lebenssituation des Betreuten verbessern oder stabilisieren. Oft fehlen dem Betreuten die Möglichkeiten, sich selbst zu helfen. Auf die Geschäftsfähigkeit des Betreuten kommt es nicht an.\nWünsche kann der Betreute auch gegenüber dem Personal der Einrichtung äußern, in der er lebt. Der Betreuer sollte auch deshalb Kontakt zum Pflegepersonal halten, damit er Kenntnis von diesen Wünschen bekommt. Lassen sich die Wünsche des Betreuten nicht feststellen, so sollte der Betreuer versuchen, den vermeintlichen Willen des Betroffenen herauszufinden. Hierzu sind Auskünfte nahestehender Personen nützlich. Anhaltspunkte dürften sich auch aus der früheren Lebensführung, Dokumenten der Gesundheitlichen Versorgungsplanung, einer Patientenverfügung oder einer Betreuungsverfügung ergeben.\n\nRechtsprechung:\n\nKammergericht Berlin,  Beschluss vom 07.07.2009, 1 W 15/09 FamRZ 2009, 1942:\n\nIst nicht feststellbar, ob an den Betreuer herangetragene Wünsche tatsächlich von dem Betroffenen stammen, weil dieser bzw. Dritte jeden Kontakt mit dem Betreuer und dem Gericht verhindern, kann der Betreuer nicht durch gerichtliche Weisung zur Erfüllung dieser Wünsche angehalten werden.\n\nBGH, Urteil vom 22.07.2009 - XII ZR 77/06 , BtPrax 2009, 290 = NJW 2009, 2814 = MDR 2009, 1226 = WM 2009, 1856:\n\nEin Wunsch des Betreuten läuft nicht bereits dann im Sinne des § 1901 Abs. 3 Satz 1 BGB dessen Wohl zuwider, wenn er dem objektiven Interesse des Betreuten widerspricht. Vielmehr ist ein Wunsch des Betreuten im Grundsatz beachtlich, sofern dessen Erfüllung nicht höherrangige Rechtsgüter des Betreuten gefährden oder seine gesamte Leben- und Versorgungssituation erheblich verschlechtern würde. Allerdings gilt der Vorrang des Willens des Betreuten nur für solche Wünsche, die Ausfluss des Selbstbestimmungsrechts des Betreuten sind und sich nicht nur als bloße Zweckmäßigkeitserwägungen darstellen. Beachtlich sind weiter nur solche Wünsche, die nicht Ausdruck\nder Erkrankung des Betreuten sind und auf der Grundlage ausreichender Tatsachenkenntnis gefasst wurden."
+      "text": "Die Betreuertätigkeit soll die Lebenssituation des Betreuten verbessern oder stabilisieren. Oft fehlen dem Betreuten die Möglichkeiten, sich selbst zu helfen (siehe: Vulnerabilität). Auf die Geschäftsfähigkeit des Betreuten kommt es nicht an.\nWünsche kann der Betreute auch gegenüber dem Personal der Einrichtung äußern, in der er lebt. Der Betreuer sollte auch deshalb Kontakt zum Pflegepersonal halten, damit er Kenntnis von diesen Wünschen bekommt. Lassen sich die Wünsche des Betreuten nicht feststellen, so sollte der Betreuer versuchen, den vermeintlichen Willen des Betroffenen herauszufinden. Hierzu sind Auskünfte nahestehender Personen nützlich. Anhaltspunkte dürften sich auch aus der früheren Lebensführung, Dokumenten der Gesundheitlichen Versorgungsplanung, einer Patientenverfügung oder einer Betreuungsverfügung ergeben.\n\nRechtsprechung:\n\nKammergericht Berlin,  Beschluss vom 07.07.2009, 1 W 15/09 FamRZ 2009, 1942:\n\nIst nicht feststellbar, ob an den Betreuer herangetragene Wünsche tatsächlich von dem Betroffenen stammen, weil dieser bzw. Dritte jeden Kontakt mit dem Betreuer und dem Gericht verhindern, kann der Betreuer nicht durch gerichtliche Weisung zur Erfüllung dieser Wünsche angehalten werden.\n\nBGH, Urteil vom 22.07.2009 - XII ZR 77/06 , BtPrax 2009, 290 = NJW 2009, 2814 = MDR 2009, 1226 = WM 2009, 1856:\n\nEin Wunsch des Betreuten läuft nicht bereits dann im Sinne des § 1901 Abs. 3 Satz 1 BGB dessen Wohl zuwider, wenn er dem objektiven Interesse des Betreuten widerspricht. Vielmehr ist ein Wunsch des Betreuten im Grundsatz beachtlich, sofern dessen Erfüllung nicht höherrangige Rechtsgüter des Betreuten gefährden oder seine gesamte Leben- und Versorgungssituation erheblich verschlechtern würde. Allerdings gilt der Vorrang des Willens des Betreuten nur für solche Wünsche, die Ausfluss des Selbstbestimmungsrechts des Betreuten sind und sich nicht nur als bloße Zweckmäßigkeitserwägungen darstellen. Beachtlich sind weiter nur solche Wünsche, die nicht Ausdruck\nder Erkrankung des Betreuten sind und auf der Grundlage ausreichender Tatsachenkenntnis gefasst wurden."
     },
     {
       "decisions": [],
@@ -508,7 +510,7 @@
     }
   ],
   "slug": "selbstbestimmung",
-  "timestamp": "2026-10-30T07:45:34Z",
+  "timestamp": "2026-11-30T11:00:16Z",
   "title": "Selbstbestimmung",
   "wikipedia_links": []
 }

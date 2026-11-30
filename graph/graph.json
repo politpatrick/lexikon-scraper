@@ -28847,6 +28847,13 @@
       "relation": "links_to",
       "source": "art:selbstbestimmung",
       "source_file": "articles/1666.json",
+      "target": "art:vulnerabilität"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:selbstbestimmung",
+      "source_file": "articles/1666.json",
       "target": "art:wahlrecht"
     },
     {
@@ -29072,6 +29079,13 @@
       "source": "art:selbstbestimmung",
       "source_file": "articles/1666.json",
       "target": "ext:www.taz.de"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:selbstbestimmung",
+      "source_file": "articles/1666.json",
+      "target": "ext:www.lexikon-betreuungsrecht.de"
     },
     {
       "confidence": "EXTRACTED",
