@@ -36,6 +36,7 @@
     "freier-wille",
     "gemeinwohlorientierung",
     "gesamtplanverfahren",
+    "gesetzlicher-vertreter",
     "intellektuelle-beeinträchtigung",
     "prozessfähigkeit",
     "prozessführung",
@@ -96,7 +97,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 66895,
+  "revid": 66951,
   "sections": [
     {
       "decisions": [],
@@ -139,11 +140,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz\n- Vertretung gegenüber Behörden, Gesamtplanverfahren, Gemeinwohlorientierung\n- Widerspruchsrecht"
+      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Gesamtplanverfahren, Gemeinwohlorientierung\n- Widerspruchsrecht"
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-11-17T11:57:04Z",
+  "timestamp": "2026-12-05T13:26:51Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

@@ -53,6 +53,7 @@
     "schenkung",
     "selbstbestimmung",
     "sterilisation",
+    "verfahrensfähigkeit",
     "vermögenssorge",
     "vertreterdokumentation",
     "vertretung-gegenüber-behörden",
@@ -170,7 +171,7 @@
     }
   ],
   "pageid": 1680,
-  "revid": 66916,
+  "revid": 66950,
   "sections": [
     {
       "decisions": [],
@@ -259,7 +260,7 @@
         "Die Rechtsstellung des Betreuers",
         "Siehe auch"
       ],
-      "text": "- Gesetzliche Vertretung, Informationspflicht, Prozessführung, Vertretung gegenüber Behörden, Betreuerhaftung, Einwilligungsvorbehalt, Sterilisation, Wunscherfüllung, Schenkung, Postkontrolle\n- Krankenhaussozialdienst\n- Angehörigenvertretungsrecht, Geheimhaltungspflicht\n- elektronischer Identitätsnachweis, Datenschutz, IT-Sicherheit\n- Freier Wille\n- natürlicher Wille, Vertreterdokumentation\n- Werkstatt für behinderte Menschen, Inklusionsbetrieb, Erwachsenenschutzübereinkommen"
+      "text": "- Gesetzliche Vertretung, Informationspflicht, Prozessführung, Vertretung gegenüber Behörden, Betreuerhaftung, Einwilligungsvorbehalt, Sterilisation, Wunscherfüllung, Schenkung, Postkontrolle\n- Krankenhaussozialdienst\n- Angehörigenvertretungsrecht, Geheimhaltungspflicht\n- elektronischer Identitätsnachweis, Datenschutz, IT-Sicherheit\n- Freier Wille, Verfahrensfähigkeit\n- natürlicher Wille, Vertreterdokumentation\n- Werkstatt für behinderte Menschen, Inklusionsbetrieb, Erwachsenenschutzübereinkommen"
     },
     {
       "decisions": [],
@@ -272,7 +273,7 @@
     }
   ],
   "slug": "gesetzlicher-vertreter",
-  "timestamp": "2026-11-22T11:41:00Z",
+  "timestamp": "2026-12-05T13:23:34Z",
   "title": "Gesetzlicher Vertreter",
   "wikipedia_links": [
     "de:Abkömmling",

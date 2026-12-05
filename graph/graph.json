@@ -31514,6 +31514,13 @@
       "relation": "links_to",
       "source": "art:gesetzlicher-vertreter",
       "source_file": "articles/1680.json",
+      "target": "art:verfahrensfähigkeit"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:gesetzlicher-vertreter",
+      "source_file": "articles/1680.json",
       "target": "art:vermögenssorge"
     },
     {
@@ -142304,6 +142311,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:gesamtplanverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:gesetzlicher-vertreter"
     },
     {
       "confidence": "EXTRACTED",
