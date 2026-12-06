@@ -3,6 +3,7 @@
     "Sozialrecht"
   ],
   "category_links": [
+    "Adressen",
     "Betreuungspersonen"
   ],
   "dead_links": [],
@@ -34,15 +35,20 @@
     "betreuungsgericht",
     "forensik",
     "freier-wille",
+    "föderalismus",
     "gemeinwohlorientierung",
     "gesamtplanverfahren",
+    "gesetzestexte",
     "gesetzlicher-vertreter",
     "intellektuelle-beeinträchtigung",
+    "mitwirkungspflicht",
+    "neu",
     "prozessfähigkeit",
     "prozessführung",
     "prozesspfleger",
     "rechtsprechung",
     "stundensatz",
+    "subsidiaritätsprinzip",
     "verfahrensfähigkeit",
     "verfahrenspfleger",
     "vertretung-gegenüber-behörden",
@@ -50,6 +56,15 @@
     "widerspruchsrecht"
   ],
   "norms": [
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "AO",
+      "id": "AO§118",
+      "label": "§ 118 AO",
+      "nummer": "118"
+    },
     {
       "alte_fassung": false,
       "einheit": "§",
@@ -90,14 +105,32 @@
       "alte_fassung": false,
       "einheit": "§",
       "fassung": null,
+      "gesetz": "SGB X",
+      "id": "SGBX§31",
+      "label": "§ 31 SGB X",
+      "nummer": "31"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
       "gesetz": "VwVfG",
       "id": "VwVfG§16",
       "label": "§ 16 VwVfG",
       "nummer": "16"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "VwVfG",
+      "id": "VwVfG§35",
+      "label": "§ 35 VwVfG",
+      "nummer": "35"
     }
   ],
   "pageid": 39311,
-  "revid": 66951,
+  "revid": 66957,
   "sections": [
     {
       "decisions": [],
@@ -121,6 +154,27 @@
       "text": "Ist ein einem Verwaltungsverfahren ein Beteiligter nicht verfahrensfähig - und ist auch kein rechtlicher Betreuer bestellt - und liegt auch keine wirksame Vorsorgevollmacht vor, so hat die Behörde beim Betreuungsgericht (betreuungsrechtl. Zuweisungssache, § 340 FamFG) die Bestellung eines besonderen Vertreters im Verwaltungsverfahren zu beantragen.\n\nRechtsgrundlagen:\n- Sozialrecht: § 15 SGB X\n- Steuerrecht: § 81 AO\n- sonst. Verwaltungsverfahren: § 16 VwVfG (bzw landesrechtl. Parallelvorschriften)."
     },
     {
+      "decisions": [],
+      "norms": [],
+      "path": [
+        "Verwaltungsverfahrensgesetz (VwVfG)"
+      ],
+      "text": "Das bundesdeutsche Verwaltungsverfahrensgesetz vom 25. Mai 1976 prägt bis heute als „Musterentwurf“ das allgemeine Verwaltungsrecht in Deutschland - auch für die sechzehn Bundesländer, die nach diesem Muster jeweils eigene Landesverwaltungsgesetze bzw. -ordnungen erlassen haben. Das VwVfG trat am 01.01.1977 für die westlichen elf Bundesländer in Kraft, für die fünf östlichen Bundesländer erst nach der deutschen Wiedervereinigung im Jahr 1990 (siehe unter Neu). Das Bundesverwaltungsverfahrensgesetz gilt grundsätzlich für die gesamte öffentlich-rechtliche Verwaltungstätigkeit aller Bundesbehörden sowie manchmal auch für Landesbehörden zum Zweck der Vereinheitlichung der verschiedenen ungeschriebenen allgemeinen Grundsätze des Verwaltungsrechts vor Ort.\n\nAls Übergangsregelung für die fünf neuen Bundesländer sah der Einigungsvertrag vor, dass das VwVfG des Bundes solange für die Ausführung von Landesrecht durch die Landesbehörden anzuwenden ist, solange noch keine eigenen Landesverwaltungsverfahrensgesetze erlassen waren. Diese Übergangsregelung war befristet bis zum 31.12.1992. Es gilt im deutschen Verwaltungsrecht wegen des Föderalismus das Subsidiaritätsprinzip, d.h. das VwVfG kommt für die Rechtsprechung nur dann zur Anwendung, wenn keine spezialgesetzlichen Regelungen als formelle Gesetze oder Rechtsverordnungen mit inhaltsgleichen oder entgegenstehenden Bestimmungen erlassen wurden."
+    },
+    {
+      "decisions": [],
+      "norms": [
+        "VwVfG§35",
+        "AO§118",
+        "SGBX§31"
+      ],
+      "path": [
+        "Verwaltungsverfahrensgesetz (VwVfG)",
+        "Verwaltungsakt"
+      ],
+      "text": "Der Rechtsbegriff des deutschen Verwaltungsakts bildete sich schon im 19. Jahrhundert heraus. Entscheidend war das Lehrbuch von Otto Mayer mit dem Titel „Deutsches Verwaltungsrecht“ aus dem Erscheinungsjahr 1895. In den deutschen Gesetzen wurde dieser Begriff aber erst nach 1945 definiert. Die erste Legaldefinition auf Deutsch lässt sich in einem Verwaltungsgerichtsgesetz von 1948 finden aus der ehemals britischen Besatzungszone. Die heute geltenden Legaldefinitionen stehen in § 35 Satz 1 VwVfG, § 118 AO und § 31 SGB X. Demnach ist ein Verwaltungsakt jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalles auf dem Gebiet des öffentlichen Rechts trifft und die auf unmittelbare Rechtswirkung nach außen gerichtet ist."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -140,11 +194,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Gesamtplanverfahren, Gemeinwohlorientierung\n- Widerspruchsrecht"
+      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Gesamtplanverfahren, Gemeinwohlorientierung\n- Widerspruchsrecht, Mitwirkungspflicht"
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-05T13:26:51Z",
+  "timestamp": "2026-12-06T10:38:41Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

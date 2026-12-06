@@ -39431,6 +39431,13 @@
       "relation": "links_to",
       "source": "art:gesetzestexte",
       "source_file": "articles/1733.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:gesetzestexte",
+      "source_file": "articles/1733.json",
       "target": "art:bestellung-mehrerer-betreuer"
     },
     {
@@ -127288,6 +127295,13 @@
       "relation": "links_to",
       "source": "art:mitwirkungspflicht",
       "source_file": "articles/39259.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:mitwirkungspflicht",
+      "source_file": "articles/39259.json",
       "target": "art:betreuerhaftung"
     },
     {
@@ -135387,6 +135401,13 @@
       "relation": "links_to",
       "source": "art:subsidiaritätsprinzip",
       "source_file": "articles/39285.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:subsidiaritätsprinzip",
+      "source_file": "articles/39285.json",
       "target": "art:betreuerbestellung"
     },
     {
@@ -142303,6 +142324,13 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:föderalismus"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:gemeinwohlorientierung"
     },
     {
@@ -142317,6 +142345,13 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:gesetzestexte"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:gesetzlicher-vertreter"
     },
     {
@@ -142325,6 +142360,20 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:intellektuelle-beeinträchtigung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:mitwirkungspflicht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:neu"
     },
     {
       "confidence": "EXTRACTED",
@@ -142360,6 +142409,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:stundensatz"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:subsidiaritätsprinzip"
     },
     {
       "confidence": "EXTRACTED",
@@ -142408,6 +142464,13 @@
       "relation": "cites_norm",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "norm:AO§118"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "norm:AO§81"
     },
     {
@@ -142436,7 +142499,21 @@
       "relation": "cites_norm",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "norm:SGBX§31"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "norm:VwVfG§16"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:VwVfG§35"
     },
     {
       "confidence": "EXTRACTED",
@@ -167687,6 +167764,12 @@
     },
     {
       "file_type": "concept",
+      "id": "norm:AO§118",
+      "label": "§ 118 AO",
+      "source_file": "articles/39311.json"
+    },
+    {
+      "file_type": "concept",
       "id": "norm:AO§122",
       "label": "§ 122 AO",
       "source_file": "articles/1641.json"
@@ -176201,6 +176284,12 @@
     },
     {
       "file_type": "concept",
+      "id": "norm:SGBX§31",
+      "label": "§ 31 SGB X",
+      "source_file": "articles/39311.json"
+    },
+    {
+      "file_type": "concept",
       "id": "norm:SGBX§32",
       "label": "§ 32 SGB X",
       "source_file": "articles/1621.json"
@@ -177398,6 +177487,12 @@
       "id": "norm:VwVfG§34",
       "label": "§ 34 VwVfG",
       "source_file": "articles/1786.json"
+    },
+    {
+      "file_type": "concept",
+      "id": "norm:VwVfG§35",
+      "label": "§ 35 VwVfG",
+      "source_file": "articles/39311.json"
     },
     {
       "file_type": "concept",

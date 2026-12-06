@@ -24,6 +24,7 @@
     "amtspflichtverletzung",
     "ausländer",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerhaftung",
     "datenschutz",
     "diskriminierungsverbot",
@@ -206,7 +207,7 @@
     }
   ],
   "pageid": 39259,
-  "revid": 65949,
+  "revid": 66955,
   "sections": [
     {
       "decisions": [],
@@ -290,11 +291,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "-Ausführliche Darstellung (Rechtsanwalt Nippel)\n-Sozialhilfe, Verhältnismäßigkeitsprinzip\n-Mittellosigkeit, Rente\n-Eidesstattliche Versicherung, Vermögensverzeichnis, Schuldnerverzeichnis\n-Vertretung gegenüber Behörden, Amtspflichtverletzung\n-Verbraucherstreitbeilegung\n-Registrierung\n-Informationspflicht\n-Personalausweis, elektronischer Identitätsnachweis, Personenstand\n-Grundrechte, Diskriminierungsverbot\n-Datenschutz, IT-Sicherheit\n-Amtsermittlungspflicht, Forensik\n-Unterstützungspflicht\n-Nutzungspflicht"
+      "text": "-Ausführliche Darstellung (Rechtsanwalt Nippel)\n-Sozialhilfe, Verhältnismäßigkeitsprinzip\n-Mittellosigkeit, Rente\n-Eidesstattliche Versicherung, Vermögensverzeichnis, Schuldnerverzeichnis\n-Vertretung gegenüber Behörden, Amtspflichtverletzung, Besonderer Vertreter im Verwaltungsverfahren\n-Verbraucherstreitbeilegung\n-Registrierung\n-Informationspflicht\n-Personalausweis, elektronischer Identitätsnachweis, Personenstand\n-Grundrechte, Diskriminierungsverbot\n-Datenschutz, IT-Sicherheit\n-Amtsermittlungspflicht, Forensik\n-Unterstützungspflicht\n-Nutzungspflicht"
     }
   ],
   "slug": "mitwirkungspflicht",
-  "timestamp": "2026-06-29T08:33:22Z",
+  "timestamp": "2026-12-06T10:37:39Z",
   "title": "Mitwirkungspflicht",
   "wikipedia_links": []
 }

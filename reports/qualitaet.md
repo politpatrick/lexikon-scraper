@@ -3,8 +3,8 @@
 ## Kennzahlen
 
 - Artikel: 317
-- Knoten: 5215 (art: 317, cat: 30, dec: 2565, ext: 578, norm: 1725)
-- Kanten: 20956 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5213, in_category: 557, links_to: 9887, references_external: 1415, superseded_by: 68)
+- Knoten: 5218 (art: 317, cat: 30, dec: 2565, ext: 578, norm: 1728)
+- Kanten: 20967 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5216, in_category: 557, links_to: 9895, references_external: 1415, superseded_by: 68)
 - Wikipedia-Links: 1444
 - Bilder: 5
 - Tote interne Links: 15 (verschiedene Ziele: 12)
@@ -17,7 +17,7 @@ Artikel ohne eingehenden Link aus einem anderen Artikel.
 
 ## Meistzitierte Normen
 
-1639 verschiedene Normen, zitiert in 274 Artikeln.
+1642 verschiedene Normen, zitiert in 274 Artikeln.
 
 | Norm | Artikel |
 |---|---|

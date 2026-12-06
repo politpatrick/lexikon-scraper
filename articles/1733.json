@@ -34,6 +34,7 @@
     "befreiter-betreuer",
     "behindertenkonvention",
     "beratung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "bestellung-mehrerer-betreuer",
     "betreuerausweis",
     "betreuerbestellung",
@@ -2782,7 +2783,7 @@
     }
   ],
   "pageid": 1733,
-  "revid": 66628,
+  "revid": 66958,
   "sections": [
     {
       "decisions": [],
@@ -3360,7 +3361,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Gesetzgebung, Wahlrecht\n- Rechtsprechung\n- Personenstand"
+      "text": "- Gesetzgebung, Wahlrecht\n- Rechtsprechung, Besonderer Vertreter im Verwaltungsverfahren\n- Personenstand"
     },
     {
       "decisions": [],
@@ -3383,7 +3384,7 @@
     }
   ],
   "slug": "gesetzestexte",
-  "timestamp": "2026-10-29T12:49:25Z",
+  "timestamp": "2026-12-06T10:39:48Z",
   "title": "Gesetzestexte",
   "wikipedia_links": [
     "de:Adoption",
