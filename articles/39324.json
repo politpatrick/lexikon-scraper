@@ -12,6 +12,7 @@
     "amtsermittlungspflicht",
     "assistenzleistungen",
     "begleitforschung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerbestellung",
     "betreutes-wohnen",
     "betreuungsbehörde",
@@ -45,7 +46,7 @@
     }
   ],
   "pageid": 39324,
-  "revid": 66908,
+  "revid": 66961,
   "sections": [
     {
       "decisions": [],
@@ -71,11 +72,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Betreuungsrechtsreform, Betreuungsorganisationsgesetz, Gemeinwohlorientierung, Betreuungsvoraussetzung\n- Betreuungsbehörde, Betreuungsgerichtshilfe, Amtsermittlungspflicht, Personenstand\n- unterstützte Entscheidungsfindung, unterstützte Kommunikation, Assistenzleistungen, Inklusionsbetrieb\n- Selbstverwaltung der deutschen Gemeinden, Altenheim, betreutes Wohnen\n- freier Wille, natürlicher Wille, Erörterungsgespräch, Eingliederungshilfe\n- Vertrauensperson\n- Begleitforschung"
+      "text": "- Betreuungsrechtsreform, Betreuungsorganisationsgesetz, Gemeinwohlorientierung, Betreuungsvoraussetzung\n- Betreuungsbehörde, Betreuungsgerichtshilfe, Amtsermittlungspflicht, Personenstand\n- unterstützte Entscheidungsfindung, unterstützte Kommunikation, Assistenzleistungen, Inklusionsbetrieb\n- Selbstverwaltung der deutschen Gemeinden, Altenheim, betreutes Wohnen\n- freier Wille, natürlicher Wille, Erörterungsgespräch, Eingliederungshilfe\n- Vertrauensperson, Besonderer Vertreter im Verwaltungsverfahren\n- Begleitforschung"
     }
   ],
   "slug": "erweiterte-unterstützung",
-  "timestamp": "2026-11-20T10:13:11Z",
+  "timestamp": "2026-12-07T15:13:00Z",
   "title": "Erweiterte Unterstützung",
   "wikipedia_links": []
 }

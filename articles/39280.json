@@ -21,6 +21,7 @@
     "diskriminierungsverbot",
     "einwilligungsfähigkeit",
     "elektronische-patientenakte",
+    "erweiterte-unterstützung",
     "gesundheitsdatennutzungsgesetz",
     "grundrechte",
     "informationspflicht",
@@ -59,7 +60,7 @@
     }
   ],
   "pageid": 39280,
-  "revid": 66846,
+  "revid": 66960,
   "sections": [
     {
       "decisions": [],
@@ -78,11 +79,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Rechtsmittel, Informationspflicht\n- Vertretung gegenüber Behörden, Rente, Prozessführung\n- besonderer Vertreter im Verwaltungsverfahren\n- Ausschließlichkeitserklärung\n- Verbraucherstreitbeilegung\n- Grundrechte, Diskriminierungsverbot\n- Bestattungsvertrag, Bestattung\n- Angehörigenvertretungsrecht, Unterstützungspflicht\n- Verhältnismäßigkeitsprinzip\n- Arztzeugnis\n- Vorsorgeregister, Organspende\n- Vollmachtswiderruf\n- MDK-Gutachten\n- elektronische Patientenakte, Patientenverfügung, Einwilligungsfähigkeit\n- Gesundheitsdatennutzungsgesetz, Datenschutz, IT-Sicherheit"
+      "text": "- Rechtsmittel, Informationspflicht\n- Vertretung gegenüber Behörden, Rente, Prozessführung\n- besonderer Vertreter im Verwaltungsverfahren, erweiterte Unterstützung\n- Ausschließlichkeitserklärung\n- Verbraucherstreitbeilegung\n- Grundrechte, Diskriminierungsverbot\n- Bestattungsvertrag, Bestattung\n- Angehörigenvertretungsrecht, Unterstützungspflicht\n- Verhältnismäßigkeitsprinzip\n- Arztzeugnis\n- Vorsorgeregister, Organspende\n- Vollmachtswiderruf\n- MDK-Gutachten\n- elektronische Patientenakte, Patientenverfügung, Einwilligungsfähigkeit\n- Gesundheitsdatennutzungsgesetz, Datenschutz, IT-Sicherheit"
     }
   ],
   "slug": "widerspruchsrecht",
-  "timestamp": "2026-11-09T08:41:36Z",
+  "timestamp": "2026-12-07T15:12:08Z",
   "title": "Widerspruchsrecht",
   "wikipedia_links": []
 }

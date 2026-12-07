@@ -133168,6 +133168,13 @@
       "relation": "links_to",
       "source": "art:widerspruchsrecht",
       "source_file": "articles/39280.json",
+      "target": "art:erweiterte-unterstützung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:widerspruchsrecht",
+      "source_file": "articles/39280.json",
       "target": "art:gesundheitsdatennutzungsgesetz"
     },
     {
@@ -142310,6 +142317,13 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:erweiterte-unterstützung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:forensik"
     },
     {
@@ -142478,6 +142492,13 @@
       "relation": "cites_norm",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "norm:BGB§130"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "norm:FamFG§340"
     },
     {
@@ -142514,6 +142535,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "norm:VwVfG§35"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:VwVfG§41"
     },
     {
       "confidence": "EXTRACTED",
@@ -144166,6 +144194,13 @@
       "source": "art:erweiterte-unterstützung",
       "source_file": "articles/39324.json",
       "target": "art:begleitforschung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:erweiterte-unterstützung",
+      "source_file": "articles/39324.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",

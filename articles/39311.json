@@ -33,6 +33,7 @@
     "allgemeines",
     "beaufsichtigung",
     "betreuungsgericht",
+    "erweiterte-unterstützung",
     "forensik",
     "freier-wille",
     "föderalismus",
@@ -73,6 +74,15 @@
       "id": "AO§81",
       "label": "§ 81 AO",
       "nummer": "81"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "BGB",
+      "id": "BGB§130",
+      "label": "§ 130 BGB",
+      "nummer": "130"
     },
     {
       "alte_fassung": false,
@@ -127,10 +137,19 @@
       "id": "VwVfG§35",
       "label": "§ 35 VwVfG",
       "nummer": "35"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "VwVfG",
+      "id": "VwVfG§41",
+      "label": "§ 41 VwVfG",
+      "nummer": "41"
     }
   ],
   "pageid": 39311,
-  "revid": 66957,
+  "revid": 66962,
   "sections": [
     {
       "decisions": [],
@@ -175,6 +194,18 @@
       "text": "Der Rechtsbegriff des deutschen Verwaltungsakts bildete sich schon im 19. Jahrhundert heraus. Entscheidend war das Lehrbuch von Otto Mayer mit dem Titel „Deutsches Verwaltungsrecht“ aus dem Erscheinungsjahr 1895. In den deutschen Gesetzen wurde dieser Begriff aber erst nach 1945 definiert. Die erste Legaldefinition auf Deutsch lässt sich in einem Verwaltungsgerichtsgesetz von 1948 finden aus der ehemals britischen Besatzungszone. Die heute geltenden Legaldefinitionen stehen in § 35 Satz 1 VwVfG, § 118 AO und § 31 SGB X. Demnach ist ein Verwaltungsakt jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalles auf dem Gebiet des öffentlichen Rechts trifft und die auf unmittelbare Rechtswirkung nach außen gerichtet ist."
     },
     {
+      "decisions": [],
+      "norms": [
+        "BGB§130",
+        "VwVfG§41"
+      ],
+      "path": [
+        "Verwaltungsverfahrensgesetz (VwVfG)",
+        "Bekanntgabe des Verwaltungsakts"
+      ],
+      "text": "Der Verwaltungsakt ist eine empfangsbedürftige Willenserklärung einer Behörde, die in der Regel an die betroffene Person selbst gerichtet ist. Bei schriftlich erlassenen Verwaltungsakten genügt für die Bekanntgabe der sogenannte Zugang gemäß § 130 BGB. Eine besonders sichere Zugangsform ist die sogenannte Zustellung, die durch das Verwaltungszustellungsgesetz (VwZG) oder entsprechende Landesgesetze geregelt wird. Rechtliche Betreuer können bzw. sollten die Post ihrer Betreuten auf sich umleiten lassen, damit ihnen alle Verwaltungsakte von Behörden im Interesse ihrer Betreuten bekannt werden und sie gegebenenfalls fristgerecht innerhalb eines Monats Widerspruch einlegen können. Durch die amtliche Bekanntgabe erlangt der Verwaltungsakt seine rechtliche Existenz (§ 41 VwVfG)."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -194,11 +225,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Gesamtplanverfahren, Gemeinwohlorientierung\n- Widerspruchsrecht, Mitwirkungspflicht"
+      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Gesamtplanverfahren, Gemeinwohlorientierung, Erweiterte Unterstützung\n- Widerspruchsrecht, Mitwirkungspflicht"
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-06T10:38:41Z",
+  "timestamp": "2026-12-07T15:14:13Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }
