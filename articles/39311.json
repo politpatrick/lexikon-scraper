@@ -31,6 +31,8 @@
   "images": [],
   "internal_links": [
     "allgemeines",
+    "amtsermittlungspflicht",
+    "ausländer",
     "beaufsichtigung",
     "betreuungsgericht",
     "erweiterte-unterstützung",
@@ -41,20 +43,25 @@
     "gesamtplanverfahren",
     "gesetzestexte",
     "gesetzlicher-vertreter",
+    "grundrechte",
     "intellektuelle-beeinträchtigung",
     "mitwirkungspflicht",
     "neu",
     "prozessfähigkeit",
     "prozessführung",
     "prozesspfleger",
+    "rechtsmittel",
     "rechtsprechung",
+    "rechtsweg-in-deutschland",
     "stundensatz",
     "subsidiaritätsprinzip",
+    "unterstützungspflicht",
     "verfahrensfähigkeit",
     "verfahrenspfleger",
     "vertretung-gegenüber-behörden",
     "vorsorgevollmacht",
-    "widerspruchsrecht"
+    "widerspruchsrecht",
+    "zwangsvollstreckung"
   ],
   "norms": [
     {
@@ -149,7 +156,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 66962,
+  "revid": 66963,
   "sections": [
     {
       "decisions": [],
@@ -206,6 +213,15 @@
       "text": "Der Verwaltungsakt ist eine empfangsbedürftige Willenserklärung einer Behörde, die in der Regel an die betroffene Person selbst gerichtet ist. Bei schriftlich erlassenen Verwaltungsakten genügt für die Bekanntgabe der sogenannte Zugang gemäß § 130 BGB. Eine besonders sichere Zugangsform ist die sogenannte Zustellung, die durch das Verwaltungszustellungsgesetz (VwZG) oder entsprechende Landesgesetze geregelt wird. Rechtliche Betreuer können bzw. sollten die Post ihrer Betreuten auf sich umleiten lassen, damit ihnen alle Verwaltungsakte von Behörden im Interesse ihrer Betreuten bekannt werden und sie gegebenenfalls fristgerecht innerhalb eines Monats Widerspruch einlegen können. Durch die amtliche Bekanntgabe erlangt der Verwaltungsakt seine rechtliche Existenz (§ 41 VwVfG)."
     },
     {
+      "decisions": [],
+      "norms": [],
+      "path": [
+        "Verwaltungsverfahrensgesetz (VwVfG)",
+        "Anfechtbarkeit des Verwaltungsakts"
+      ],
+      "text": "Die deutschen Verwaltungsbehörden können ihre gesetzlich geregelten Rechte s.o. gegenüber den einzelnen Bürgerinnen und Bürgern – auch gegenüber Ausländern - selbst durch Verwaltungsakte festsetzen und diese auch zwangsweise durchsetzen. Dies ist für eine problemlos funktionierende Verwaltung auch notwendig. Die Bürgerin und der Bürger befinden sich in einer „Klägerrolle“, sie müssen im eigenen Interesse tätig werden und ggf. sogar eine Klage erheben, um ihre verfassungsmäßigen Rechtsansprüche und Grundrechte in Deutschland durchzusetzen. Sehr viele Menschen sind mit dieser Rolle aber leider überfordert und benötigen deshalb Unterstützung.\n\nDeutsche Verwaltungsakte sind heute alle mit einer Rechtsmittelbelehrung versehen, die den betroffenen Bürgerinnen und Bürgern ihren möglichen Rechtsweg weisen soll. Beim Verwaltungsakt heißen die beiden möglichen Rechtsmittel Widerspruch und Anfechtungsklage. In beiden juristischen Verfahren haben Widerspruchsbehörde und Gericht den Sachverhalt von Amts wegen zu ermitteln (= Untersuchungsgrundsatz) und selbst auf die Stellung sachdienlicher Anträge hinzuwirken. Dies erledigt ggf. der besondere Vertreter im (demokratischen) Verwaltungsverfahren."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -229,7 +245,7 @@
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-07T15:14:13Z",
+  "timestamp": "2026-12-08T10:40:34Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

@@ -144,6 +144,7 @@
     "anhörung",
     "aufenthaltsbestimmung",
     "ausbildung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerbestellung",
     "betreuervergütung",
     "betreuungsgericht",
@@ -308,7 +309,7 @@
     }
   ],
   "pageid": 1517,
-  "revid": 66502,
+  "revid": 66964,
   "sections": [
     {
       "decisions": [],
@@ -415,7 +416,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Abschiebung, Haager Übereinkommen, Grundrechte, Schwerbehindertenausweis, Alltagsgeschäfte, Patientenverfügung, Umgangsbestimmung, Aufenthaltsbestimmung, Meldepflicht, Mitwirkungspflicht, Betreuungsverein, Vertretung gegenüber Behörden, Unterstützungspflicht, Anfangsgespräch, Erörterungsgespräch, digitale Barrierefreiheit, Regress der Staatskasse\n- Vulnerabilität, Gesundheitsdatennutzungsgesetz, Notfalldaten\n- Einsichts- und Steuerungsfähigkeit, ordre public, Rundfunkbeitrag\n- Polizeirecht\n- Globales Nachhaltigkeitsziel 10, Personenstand, Ehefähigkeit\n- Eidesstattliche Versicherung, Erbschaft, Zwangsvollstreckung\n- Was ist neu?"
+      "text": "- Abschiebung, Haager Übereinkommen, Grundrechte, Schwerbehindertenausweis, Alltagsgeschäfte, Patientenverfügung, Umgangsbestimmung, Aufenthaltsbestimmung, Meldepflicht, Mitwirkungspflicht, Betreuungsverein, Vertretung gegenüber Behörden, Unterstützungspflicht, Anfangsgespräch, Erörterungsgespräch, digitale Barrierefreiheit, Regress der Staatskasse\n- Vulnerabilität, Gesundheitsdatennutzungsgesetz, Notfalldaten\n- Einsichts- und Steuerungsfähigkeit, ordre public, Rundfunkbeitrag\n- Polizeirecht\n- Globales Nachhaltigkeitsziel 10, Personenstand, Ehefähigkeit\n- Eidesstattliche Versicherung, Erbschaft, Zwangsvollstreckung, Besonderer Vertreter im Verwaltungsverfahren\n- Was ist neu?"
     },
     {
       "decisions": [],
@@ -462,7 +463,7 @@
     }
   ],
   "slug": "ausländer",
-  "timestamp": "2026-10-28T14:27:36Z",
+  "timestamp": "2026-12-08T10:42:17Z",
   "title": "Ausländer",
   "wikipedia_links": [
     "de:EGBGB",

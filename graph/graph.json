@@ -2576,6 +2576,13 @@
       "relation": "links_to",
       "source": "art:ausländer",
       "source_file": "articles/1517.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:ausländer",
+      "source_file": "articles/1517.json",
       "target": "art:betreuerbestellung"
     },
     {
@@ -142303,6 +142310,20 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:amtsermittlungspflicht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:ausländer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:beaufsichtigung"
     },
     {
@@ -142373,6 +142394,13 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:grundrechte"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:intellektuelle-beeinträchtigung"
     },
     {
@@ -142415,7 +142443,21 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:rechtsmittel"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:rechtsprechung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:rechtsweg-in-deutschland"
     },
     {
       "confidence": "EXTRACTED",
@@ -142430,6 +142472,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:subsidiaritätsprinzip"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:unterstützungspflicht"
     },
     {
       "confidence": "EXTRACTED",
@@ -142465,6 +142514,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:widerspruchsrecht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:zwangsvollstreckung"
     },
     {
       "confidence": "EXTRACTED",
