@@ -142601,6 +142601,20 @@
     },
     {
       "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:VwVfG§48"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:VwVfG§49"
+    },
+    {
+      "confidence": "EXTRACTED",
       "relation": "cites_decision",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
@@ -142612,6 +142626,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "dec:XII ZB 427/17"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "ext:www.lexikon-betreuungsrecht.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -177596,6 +177617,18 @@
       "id": "norm:VwVfG§43",
       "label": "§ 43 VwVfG",
       "source_file": "articles/2055.json"
+    },
+    {
+      "file_type": "concept",
+      "id": "norm:VwVfG§48",
+      "label": "§ 48 VwVfG",
+      "source_file": "articles/39311.json"
+    },
+    {
+      "file_type": "concept",
+      "id": "norm:VwVfG§49",
+      "label": "§ 49 VwVfG",
+      "source_file": "articles/39311.json"
     },
     {
       "file_type": "concept",

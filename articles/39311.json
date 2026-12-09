@@ -27,7 +27,9 @@
       "label": "BGH – XII ZB 427/17"
     }
   ],
-  "external_links": [],
+  "external_links": [
+    "https://www.lexikon-betreuungsrecht.de/Postkontrolle#Zustellung"
+  ],
   "images": [],
   "internal_links": [
     "allgemeines",
@@ -153,10 +155,28 @@
       "id": "VwVfG§41",
       "label": "§ 41 VwVfG",
       "nummer": "41"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "VwVfG",
+      "id": "VwVfG§48",
+      "label": "§ 48 VwVfG",
+      "nummer": "48"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "VwVfG",
+      "id": "VwVfG§49",
+      "label": "§ 49 VwVfG",
+      "nummer": "49"
     }
   ],
   "pageid": 39311,
-  "revid": 66963,
+  "revid": 66966,
   "sections": [
     {
       "decisions": [],
@@ -222,6 +242,18 @@
       "text": "Die deutschen Verwaltungsbehörden können ihre gesetzlich geregelten Rechte s.o. gegenüber den einzelnen Bürgerinnen und Bürgern – auch gegenüber Ausländern - selbst durch Verwaltungsakte festsetzen und diese auch zwangsweise durchsetzen. Dies ist für eine problemlos funktionierende Verwaltung auch notwendig. Die Bürgerin und der Bürger befinden sich in einer „Klägerrolle“, sie müssen im eigenen Interesse tätig werden und ggf. sogar eine Klage erheben, um ihre verfassungsmäßigen Rechtsansprüche und Grundrechte in Deutschland durchzusetzen. Sehr viele Menschen sind mit dieser Rolle aber leider überfordert und benötigen deshalb Unterstützung.\n\nDeutsche Verwaltungsakte sind heute alle mit einer Rechtsmittelbelehrung versehen, die den betroffenen Bürgerinnen und Bürgern ihren möglichen Rechtsweg weisen soll. Beim Verwaltungsakt heißen die beiden möglichen Rechtsmittel Widerspruch und Anfechtungsklage. In beiden juristischen Verfahren haben Widerspruchsbehörde und Gericht den Sachverhalt von Amts wegen zu ermitteln (= Untersuchungsgrundsatz) und selbst auf die Stellung sachdienlicher Anträge hinzuwirken. Dies erledigt ggf. der besondere Vertreter im (demokratischen) Verwaltungsverfahren."
     },
     {
+      "decisions": [],
+      "norms": [
+        "VwVfG§48",
+        "VwVfG§49"
+      ],
+      "path": [
+        "Verwaltungsverfahrensgesetz (VwVfG)",
+        "Aufhebung des Verwaltungsakts"
+      ],
+      "text": "Die deutschen Verwaltungsbehörden oder Gerichte können Verwaltungsakte wieder aufheben. Man unterscheidet Rücknahme und Widerruf. Diese beiden Aufhebungen erfolgen außerhalb eines Rechtsmittelverfahrens. Die Rücknahme bezieht sich auf erkannt rechtswidrige, der Widerruf auf rechtmäßige Verwaltungsakte. Sowohl für den Betroffenen begünstigende als auch belastende Verwaltungsakte können zurückgenommen oder widerrufen werden. Dabei sind Rücknahme (zum Beispiel gemäß § 48 VwVfG) und Widerruf (zum Beispiel gemäß § 49 VwVfG) selbst Verwaltungsakte, die in den gleichen Verwaltungsverfahrensgesetzen geregelt werden."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -245,7 +277,7 @@
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-08T10:40:34Z",
+  "timestamp": "2026-12-09T12:27:29Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }
