@@ -303,6 +303,7 @@
     "http://www.amazon.de/exec/obidos/ASIN/3943787974/internetsevon-21",
     "http://www.bundessozialgericht.de",
     "http://www.dbsv.org/ratgeber/recht/schriftenreihe-zum-blindenrecht/heft-10-rechtsschutz-und-rechtsberatung/?style=0%3Fpromo",
+    "https://www.lexikon-betreuungsrecht.de/Besonderer_Vertreter_im_Verwaltungsverfahren#Verwaltungsakt",
     "https://www.lexikon-betreuungsrecht.de/Postkontrolle#Zustellung"
   ],
   "images": [],
@@ -590,7 +591,7 @@
     }
   ],
   "pageid": 1641,
-  "revid": 66758,
+  "revid": 66967,
   "sections": [
     {
       "decisions": [],
@@ -798,7 +799,7 @@
     }
   ],
   "slug": "vertretung-gegenüber-behörden",
-  "timestamp": "2026-10-30T08:39:50Z",
+  "timestamp": "2026-12-11T12:39:14Z",
   "title": "Vertretung gegenüber Behörden",
   "wikipedia_links": [
     "de:Behörde",
