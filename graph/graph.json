@@ -80157,6 +80157,13 @@
       "relation": "links_to",
       "source": "art:umgangsbestimmung",
       "source_file": "articles/1883.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:umgangsbestimmung",
+      "source_file": "articles/1883.json",
       "target": "art:betreuungsgericht"
     },
     {
@@ -126274,6 +126281,13 @@
       "source": "art:gewaltschutzanordnung",
       "source_file": "articles/39255.json",
       "target": "art:beaufsichtigung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:gewaltschutzanordnung",
+      "source_file": "articles/39255.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",

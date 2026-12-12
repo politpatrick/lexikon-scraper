@@ -69,6 +69,7 @@
     "allgemeines",
     "aufenthaltsbestimmung",
     "aufgabenkreis",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuungsgericht",
     "betreuungsrechtsreform",
     "eherecht-und-betreuung",
@@ -219,7 +220,7 @@
     }
   ],
   "pageid": 1883,
-  "revid": 66250,
+  "revid": 66969,
   "sections": [
     {
       "decisions": [],
@@ -339,11 +340,11 @@
         "Umgangsbestimmungsrecht",
         "Siehe auch"
       ],
-      "text": "-Eherecht und Betreuung, Personenstand\n-Grundrechte, Aufenthaltsbestimmung, Gewaltschutzanordnung, Zugangsrecht, Selbstbestimmung, Maßregeln der Besserung und Sicherung, Erziehungsmaßregeln\n-Vertretung gegenüber Behörden, Gemeinwohlorientierung"
+      "text": "-Eherecht und Betreuung, Personenstand\n-Grundrechte, Aufenthaltsbestimmung, Gewaltschutzanordnung, Zugangsrecht, Selbstbestimmung, Maßregeln der Besserung und Sicherung, Erziehungsmaßregeln\n-Vertretung gegenüber Behörden, Besonderer Vertreter im Verwaltungsverfahren, Gemeinwohlorientierung"
     }
   ],
   "slug": "umgangsbestimmung",
-  "timestamp": "2026-09-19T11:35:18Z",
+  "timestamp": "2026-12-12T10:53:08Z",
   "title": "Umgangsbestimmung",
   "wikipedia_links": []
 }

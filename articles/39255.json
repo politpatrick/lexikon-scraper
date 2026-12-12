@@ -16,6 +16,7 @@
     "aufenthaltsbestimmung",
     "aufgabenkreis",
     "beaufsichtigung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuungsrichter",
     "datenschutz",
     "digitale-barrierefreiheit",
@@ -85,7 +86,7 @@
     }
   ],
   "pageid": 39255,
-  "revid": 66378,
+  "revid": 66968,
   "sections": [
     {
       "decisions": [],
@@ -115,11 +116,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Gesetzgebung in Deutschland\n- Rechtsprechung in Deutschland, Forensik\n- Grundrechte, Diskriminierungsverbot\n- Datenschutz, IT-Sicherheit, digitale Barrierefreiheit\n- Betreuungsrichter\n- Umgangsbestimmung, ordre public, Polizeirecht\n- Anhörung\n- Zugangsrecht\n- Einstweilige Anordnung\n- Beaufsichtigung\n- Amtsermittlungspflicht\n- Erziehungsmaßregeln\n- Maßregeln der Besserung und Sicherung, Strafprozess\n- Eherecht und Betreuung, Ehefähigkeit, Einwilligungsfähigkeit, Personenstand\n- Rechtspfleger\n- Unterbringung\n- Sachverständigengutachten\n- Aufenthaltsbestimmung\n- Was ist neu?"
+      "text": "- Gesetzgebung in Deutschland\n- Rechtsprechung in Deutschland, Forensik\n- Grundrechte, Diskriminierungsverbot, Besonderer Vertreter im Verwaltungsverfahren\n- Datenschutz, IT-Sicherheit, digitale Barrierefreiheit\n- Betreuungsrichter\n- Umgangsbestimmung, ordre public, Polizeirecht\n- Anhörung\n- Zugangsrecht\n- Einstweilige Anordnung\n- Beaufsichtigung\n- Amtsermittlungspflicht\n- Erziehungsmaßregeln\n- Maßregeln der Besserung und Sicherung, Strafprozess\n- Eherecht und Betreuung, Ehefähigkeit, Einwilligungsfähigkeit, Personenstand\n- Rechtspfleger\n- Unterbringung\n- Sachverständigengutachten\n- Aufenthaltsbestimmung\n- Was ist neu?"
     }
   ],
   "slug": "gewaltschutzanordnung",
-  "timestamp": "2026-10-19T13:19:14Z",
+  "timestamp": "2026-12-12T10:49:51Z",
   "title": "Gewaltschutzanordnung",
   "wikipedia_links": [
     "de:Gewaltschutzgesetz"
