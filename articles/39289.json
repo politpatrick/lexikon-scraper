@@ -5,7 +5,9 @@
   "category_links": [],
   "dead_links": [],
   "decisions": [],
-  "external_links": [],
+  "external_links": [
+    "https://www.lexikon-betreuungsrecht.de/Besonderer_Vertreter_im_Verwaltungsverfahren#Aufhebung_des_Verwaltungsakts"
+  ],
   "images": [],
   "internal_links": [
     "amtsermittlungspflicht",
@@ -18,6 +20,7 @@
     "beamte-als-betreuer",
     "behördenbetreuer",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuer-(ehrenamt)",
     "betreuerbestellung",
     "betreuerwechsel",
@@ -245,7 +248,7 @@
     }
   ],
   "pageid": 39289,
-  "revid": 66107,
+  "revid": 66973,
   "sections": [
     {
       "decisions": [],
@@ -335,11 +338,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Genehmigungspflichten, Überprüfungsfrist\n- Mitteilungspflicht, Personenstand, Auskunftspflicht, Finanzamt, Anlagegeld\n- Amtsermittlungspflicht, Amtspflichtverletzung\n- Vulnerabilität\n- Unterstützungspflicht\n- Beamte als Betreuer, Tod des Betreuers, Behördenbetreuer\n- Strafprozess\n- Waffenfund\n- Tierschutz\n- Wohnungsangelegenheiten"
+      "text": "- Genehmigungspflichten, Überprüfungsfrist\n- Mitteilungspflicht, Personenstand, Auskunftspflicht, Finanzamt, Anlagegeld\n- Amtsermittlungspflicht, Amtspflichtverletzung\n- Vulnerabilität\n- Unterstützungspflicht, Besonderer Vertreter im Verwaltungsverfahren\n- Beamte als Betreuer, Tod des Betreuers, Behördenbetreuer\n- Strafprozess\n- Waffenfund\n- Tierschutz\n- Wohnungsangelegenheiten"
     }
   ],
   "slug": "anzeigepflicht",
-  "timestamp": "2026-07-25T09:55:40Z",
+  "timestamp": "2026-12-13T13:29:48Z",
   "title": "Anzeigepflicht",
   "wikipedia_links": [
     "de:Ermittlungsverfahren",

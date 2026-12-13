@@ -49,6 +49,7 @@
     "beaufsichtigung",
     "befreiter-betreuer",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuer-(ehrenamt)",
     "betreuerbestellung",
     "betreuerpflichten",
@@ -169,7 +170,7 @@
     }
   ],
   "pageid": 1853,
-  "revid": 66511,
+  "revid": 66970,
   "sections": [
     {
       "decisions": [],
@@ -248,7 +249,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Befreiter Betreuer, Beamte als Betreuer, Ermessensvergütung, Eingruppierung, Betreuungsbehörde, Vulnerabilität, Unterstützungspflicht, Diskriminierungsverbot, Beaufsichtigung, Amtspflichtverletzung, Anzeigepflicht\n- Einwilligungsfähigkeit\n- Selbstverwaltung der deutschen Gemeinden, elektronisches Gerichts- und Verwaltungspostfach, digitale Barrierefreiheit, Gemeinwohlorientierung\n- Verfahrenspfleger, Rechtsprechung zum Verfahrenspfleger\n- Unfallversicherung"
+      "text": "- Befreiter Betreuer, Beamte als Betreuer, Ermessensvergütung, Eingruppierung, Betreuungsbehörde, Vulnerabilität, Unterstützungspflicht, Diskriminierungsverbot, Beaufsichtigung, Amtspflichtverletzung, Anzeigepflicht\n- Einwilligungsfähigkeit\n- Selbstverwaltung der deutschen Gemeinden, elektronisches Gerichts- und Verwaltungspostfach, digitale Barrierefreiheit, Gemeinwohlorientierung\n- Verfahrenspfleger, Rechtsprechung zum Verfahrenspfleger, Besonderer Vertreter im Verwaltungsverfahren\n- Unfallversicherung"
     },
     {
       "decisions": [],
@@ -269,7 +270,7 @@
     }
   ],
   "slug": "behördenbetreuer",
-  "timestamp": "2026-10-28T14:37:36Z",
+  "timestamp": "2026-12-13T13:17:15Z",
   "title": "Behördenbetreuer",
   "wikipedia_links": [
     "de:Arbeitsverhältnis",

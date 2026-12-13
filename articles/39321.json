@@ -9,6 +9,7 @@
   "images": [],
   "internal_links": [
     "angehörigenvertretungsrecht",
+    "anzeigepflicht",
     "auskunftspflicht",
     "beglaubigung-durch-betreuungsbehörde",
     "bestattung",
@@ -188,7 +189,7 @@
     }
   ],
   "pageid": 39321,
-  "revid": 66797,
+  "revid": 66975,
   "sections": [
     {
       "decisions": [],
@@ -265,11 +266,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Eherecht und Betreuung, Betreuungsgerichtshilfe, Angehörigenvertretungsrecht, Familienverfahrensgesetz, Auskunftspflicht, Unterstützungspflicht, Trennungsgebot\n- Ehefähigkeit, Vaterschaftsanerkennung, Kindschaftsrecht, Erziehungsmaßregeln\n- Gemeinwohlorientierung\n- Einwilligungsvorbehalt\n- Patientenvertreter, Medikationsplan, Pflicht zur Betreuungsübernahme?\n- Registrierung, Rechtsverkehr in Deutschland, Genehmigungspflichten\n- Rente, Pflegeversicherung, Vermögensverzeichnis\n- Bestattung, Bestattungsvertrag\n- Selbstbestimmung, Gesetzestexte, Forensik\n- Personalausweis, Meldepflicht"
+      "text": "- Eherecht und Betreuung, Betreuungsgerichtshilfe, Angehörigenvertretungsrecht, Familienverfahrensgesetz, Auskunftspflicht, Unterstützungspflicht, Trennungsgebot\n- Ehefähigkeit, Vaterschaftsanerkennung, Kindschaftsrecht, Erziehungsmaßregeln\n- Gemeinwohlorientierung\n- Einwilligungsvorbehalt\n- Patientenvertreter, Medikationsplan, Pflicht zur Betreuungsübernahme?\n- Registrierung, Rechtsverkehr in Deutschland, Genehmigungspflichten\n- Rente, Pflegeversicherung, Vermögensverzeichnis\n- Bestattung, Bestattungsvertrag\n- Selbstbestimmung, Gesetzestexte, Forensik\n- Personalausweis, Meldepflicht, Anzeigepflicht"
     }
   ],
   "slug": "personenstand",
-  "timestamp": "2026-10-31T10:40:58Z",
+  "timestamp": "2026-12-13T13:33:07Z",
   "title": "Personenstand",
   "wikipedia_links": []
 }

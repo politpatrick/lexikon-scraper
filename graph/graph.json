@@ -79128,6 +79128,13 @@
       "relation": "links_to",
       "source": "art:behördenbetreuer",
       "source_file": "articles/1853.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:behördenbetreuer",
+      "source_file": "articles/1853.json",
       "target": "art:betreuer-(ehrenamt)"
     },
     {
@@ -136360,6 +136367,13 @@
       "relation": "links_to",
       "source": "art:anzeigepflicht",
       "source_file": "articles/39289.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:anzeigepflicht",
+      "source_file": "articles/39289.json",
       "target": "art:betreuer-(ehrenamt)"
     },
     {
@@ -136746,6 +136760,13 @@
       "source": "art:anzeigepflicht",
       "source_file": "articles/39289.json",
       "target": "norm:PStG§30"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:anzeigepflicht",
+      "source_file": "articles/39289.json",
+      "target": "ext:www.lexikon-betreuungsrecht.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -142331,6 +142352,13 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:anzeigepflicht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:ausländer"
     },
     {
@@ -142339,6 +142367,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:beaufsichtigung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:behördenbetreuer"
     },
     {
       "confidence": "EXTRACTED",
@@ -143732,6 +143767,13 @@
       "source": "art:personenstand",
       "source_file": "articles/39321.json",
       "target": "art:angehörigenvertretungsrecht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:personenstand",
+      "source_file": "articles/39321.json",
+      "target": "art:anzeigepflicht"
     },
     {
       "confidence": "EXTRACTED",
