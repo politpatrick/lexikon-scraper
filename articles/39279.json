@@ -93,7 +93,7 @@
     }
   ],
   "pageid": 39279,
-  "revid": 66806,
+  "revid": 66976,
   "sections": [
     {
       "decisions": [],
@@ -121,6 +121,15 @@
         "einheitliche Kodiersysteme"
       ],
       "text": "Die Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme (ICD) ist das einheitliche Kodiersystem bzw. die Klassifikation für Diagnosen in der ambulanten und stationären Gesundheitsversorgung in Deutschland. Es gibt noch weitere Klassifikationen, die zur korrekten Abrechnung der Kosten im Gesundheitswesen sehr wichtig sind."
+    },
+    {
+      "decisions": [],
+      "norms": [],
+      "path": [
+        "einheitliche Kodiersysteme",
+        "SNOMED CT"
+      ],
+      "text": "Die internationale Referenzterminologie im Gesundheitswesen SNOMED CT soll die Interoperabilität der verschiedenen Computersysteme global und logisch korrekt möglich machen. In gewisser Weise ersetzt oder ergänzt diese Fachvermittlungssprache das alte Fachlatein der akademischen Ärzteschaft."
     },
     {
       "decisions": [],
@@ -167,7 +176,7 @@
     }
   ],
   "slug": "interoperabilität",
-  "timestamp": "2026-11-02T10:44:21Z",
+  "timestamp": "2026-12-14T10:11:18Z",
   "title": "Interoperabilität",
   "wikipedia_links": []
 }
