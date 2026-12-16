@@ -133123,6 +133123,13 @@
     },
     {
       "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:interoperabilität",
+      "source_file": "articles/39279.json",
+      "target": "ext:www.snomed.org"
+    },
+    {
+      "confidence": "EXTRACTED",
       "relation": "links_to",
       "source": "art:widerspruchsrecht",
       "source_file": "articles/39280.json",
@@ -138587,6 +138594,13 @@
       "source": "art:gesundheitsdatennutzungsgesetz",
       "source_file": "articles/39296.json",
       "target": "art:begleitforschung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:gesundheitsdatennutzungsgesetz",
+      "source_file": "articles/39296.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",
@@ -167371,6 +167385,12 @@
       "id": "ext:www.sms.sachsen.de",
       "label": "www.sms.sachsen.de",
       "source_file": "articles/1763.json"
+    },
+    {
+      "file_type": "concept",
+      "id": "ext:www.snomed.org",
+      "label": "www.snomed.org",
+      "source_file": "articles/39279.json"
     },
     {
       "file_type": "concept",

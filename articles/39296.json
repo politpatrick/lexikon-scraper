@@ -15,6 +15,7 @@
     "arztzeugnis",
     "aufgabenkreis",
     "begleitforschung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuungszahlen",
     "datenschutz",
     "digitale-barrierefreiheit",
@@ -79,7 +80,7 @@
     }
   ],
   "pageid": 39296,
-  "revid": 66910,
+  "revid": 66980,
   "sections": [
     {
       "decisions": [],
@@ -134,7 +135,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Gesetzgebung in Deutschland\n- Rechtsprechung in Deutschland\n- Datenschutz, IT-Sicherheit, Interoperabilität, digitale Barrierefreiheit\n- Geheimhaltungspflicht, Schweigepflicht, Nutzungspflicht\n- Begleitforschung, Betreuungszahlen\n- Vulnerabilität, Gemeinwohlorientierung\n- MDK-Gutachten, Arztzeugnis, Sachverständigengutachten\n- Was ist neu?\n- Heilbehandlung, Informationspflicht, Zwangsbehandlung, Genehmigung der Heilbehandlung\n- Medikationsplan, e-Rezept, elektronische Patientenakte\n- Dokumentationspflicht\n- Globales Nachhaltigkeitsziel 10, Haager Übereinkommen"
+      "text": "- Gesetzgebung in Deutschland\n- Rechtsprechung in Deutschland\n- Datenschutz, IT-Sicherheit, Interoperabilität, digitale Barrierefreiheit\n- Geheimhaltungspflicht, Schweigepflicht, Nutzungspflicht\n- Begleitforschung, Betreuungszahlen\n- Vulnerabilität, Gemeinwohlorientierung, Besonderer Vertreter im Verwaltungsverfahren\n- MDK-Gutachten, Arztzeugnis, Sachverständigengutachten\n- Was ist neu?\n- Heilbehandlung, Informationspflicht, Zwangsbehandlung, Genehmigung der Heilbehandlung\n- Medikationsplan, e-Rezept, elektronische Patientenakte\n- Dokumentationspflicht\n- Globales Nachhaltigkeitsziel 10, Haager Übereinkommen"
     },
     {
       "decisions": [],
@@ -146,7 +147,7 @@
     }
   ],
   "slug": "gesundheitsdatennutzungsgesetz",
-  "timestamp": "2026-11-20T10:15:07Z",
+  "timestamp": "2026-12-15T10:49:19Z",
   "title": "Gesundheitsdatennutzungsgesetz",
   "wikipedia_links": []
 }

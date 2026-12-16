@@ -8,7 +8,8 @@
   "decisions": [],
   "external_links": [
     "https://www.bfarm.de/DE/Home/_node.html",
-    "https://www.ias.uni-stuttgart.de/service/begriffslexikon/bedeutung-der-interoperabilitaet-fuer-das-internet-der-dinge/"
+    "https://www.ias.uni-stuttgart.de/service/begriffslexikon/bedeutung-der-interoperabilitaet-fuer-das-internet-der-dinge/",
+    "https://www.snomed.org"
   ],
   "images": [],
   "internal_links": [
@@ -93,7 +94,7 @@
     }
   ],
   "pageid": 39279,
-  "revid": 66976,
+  "revid": 66979,
   "sections": [
     {
       "decisions": [],
@@ -172,11 +173,11 @@
       "path": [
         "Weblinks"
       ],
-      "text": "- Begriffslexikon der Universität Stuttgart zur Interoperabilität\n- Internetseite des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)"
+      "text": "- Begriffslexikon der Universität Stuttgart zur Interoperabilität\n- Internetseite des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)\n- Was ist SNOMED CT?"
     }
   ],
   "slug": "interoperabilität",
-  "timestamp": "2026-12-14T10:11:18Z",
+  "timestamp": "2026-12-15T10:47:19Z",
   "title": "Interoperabilität",
   "wikipedia_links": []
 }
