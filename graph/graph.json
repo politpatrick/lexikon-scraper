@@ -139139,6 +139139,13 @@
       "relation": "links_to",
       "source": "art:it-sicherheit",
       "source_file": "articles/39298.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:it-sicherheit",
+      "source_file": "articles/39298.json",
       "target": "art:datenschutz"
     },
     {

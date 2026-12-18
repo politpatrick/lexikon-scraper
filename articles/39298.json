@@ -14,6 +14,7 @@
   "images": [],
   "internal_links": [
     "assistenzleistungen",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "datenschutz",
     "digitale-barrierefreiheit",
     "dokumentationspflicht",
@@ -83,7 +84,7 @@
     }
   ],
   "pageid": 39298,
-  "revid": 66306,
+  "revid": 66987,
   "sections": [
     {
       "decisions": [],
@@ -147,7 +148,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Software, Datenschutz, ordre public, Polizeirecht, Forensik\n- Was ist neu?\n- digitale Barrierefreiheit, Assistenzleistungen, Unterstützte Kommunikation, Gemeinwohlorientierung\n- Interoperabilität\n- elektronisches Gerichts- und Verwaltungspostfach, Nutzungspflicht\n- elektronischer Identitätsnachweis\n- Rechtsverkehr in Deutschland, Rechtsmittel\n- E-Rezept, e-Rechnung\n- elektronische Patientenakte, Familienverfahrensgesetz, Vulnerabilität\n- Zugriffsrecht, Notfalldaten, Vorsorgeregisterverordnung\n- Informationspflicht, Dokumentationspflicht\n- Vermögensverzeichnis, Schuldnerverzeichnis"
+      "text": "- Software, Datenschutz, ordre public, Polizeirecht, Forensik\n- Was ist neu?\n- digitale Barrierefreiheit, Assistenzleistungen, Unterstützte Kommunikation, Gemeinwohlorientierung\n- Interoperabilität\n- elektronisches Gerichts- und Verwaltungspostfach, Nutzungspflicht, Besonderer Vertreter im Verwaltungsverfahren\n- elektronischer Identitätsnachweis\n- Rechtsverkehr in Deutschland, Rechtsmittel\n- E-Rezept, e-Rechnung\n- elektronische Patientenakte, Familienverfahrensgesetz, Vulnerabilität\n- Zugriffsrecht, Notfalldaten, Vorsorgeregisterverordnung\n- Informationspflicht, Dokumentationspflicht\n- Vermögensverzeichnis, Schuldnerverzeichnis"
     },
     {
       "decisions": [],
@@ -159,7 +160,7 @@
     }
   ],
   "slug": "it-sicherheit",
-  "timestamp": "2026-10-07T09:35:51Z",
+  "timestamp": "2026-12-17T12:21:11Z",
   "title": "IT-Sicherheit",
   "wikipedia_links": []
 }
