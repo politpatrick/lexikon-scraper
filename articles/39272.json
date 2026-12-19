@@ -24,6 +24,7 @@
     "eingliederungshilfe",
     "elektronische-patientenakte",
     "elektronischer-identitätsnachweis",
+    "gemeinwohlorientierung",
     "haager-übereinkommen",
     "inklusionsbetrieb",
     "mdk-gutachten",
@@ -81,7 +82,7 @@
     }
   ],
   "pageid": 39272,
-  "revid": 65366,
+  "revid": 66989,
   "sections": [
     {
       "decisions": [],
@@ -91,7 +92,7 @@
       "path": [
         "Einleitung"
       ],
-      "text": "Behinderungen werden vom Medizinischen Dienst öffentlich-rechtlich begutachtet, fallbezogen in Prozentstufen (= Grade) taxiert sowie amtlich festgestellt und mitgeteilt. Als schwerbehindert gelten Menschen mit einem Grad der Behinderung ab 50 %. Das Deutsche Schwerbehindertenrecht wurde als Teil 2 in das Sozialgesetzbuch 9 (SGB IX) integriert. Menschen mit einem festgestellten Grad der Behinderung zwischen 50 und 100 % gelten in Deutschland heute als geschützter Personenkreis. Schwerbehinderte besitzen gesetzlich geregelte Privilegien, zum Beispiel haben sie einen Anspruch auf unentgeltliche Beförderung im öffentlichen Personennahverkehr. Dies soll der Teilhabe von Schwerbehinderten am Leben in der Gemeinschaft dienen.\n\nDas Verfahren zur amtlichen Feststellung einer individuellen Behinderung ist in § 152 SGB IX gesetzlich geregelt."
+      "text": "Behinderungen werden vom Medizinischen Dienst öffentlich-rechtlich begutachtet, fallbezogen in Prozentstufen (= Grade) taxiert sowie amtlich festgestellt und mitgeteilt. Als schwerbehindert gelten Menschen mit einem Grad der Behinderung ab 50 %. Das Deutsche Schwerbehindertenrecht wurde als Teil 2 in das Sozialgesetzbuch 9 (SGB IX) integriert. Menschen mit einem festgestellten Grad der Behinderung zwischen 50 und 100 % gelten in Deutschland heute als geschützter natürlicher Personenkreis. Schwerbehinderte besitzen gesetzlich geregelte Privilegien, zum Beispiel haben sie einen Anspruch auf unentgeltliche Beförderung im öffentlichen Personennahverkehr. Dies soll der Teilhabe von Schwerbehinderten am Leben in der Gemeinschaft dienen.\n\nDas Verfahren zur amtlichen Feststellung einer individuellen Behinderung ist in § 152 SGB IX gesetzlich geregelt."
     },
     {
       "decisions": [],
@@ -129,7 +130,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Vulnerabilität, Elektronische Patientenakte, Notfalldaten\n- Eingliederungshilfe, Assistenzleistungen\n- Vertretung gegenüber Behörden\n- Personalausweis, elektronischer Identitätsnachweis, Personenstand\n- Vertrauensperson\n- Unterstützungspflicht\n- Digitale Barrierefreiheit, Nutzungspflicht\n- Inklusionsbetrieb, Anzeigepflicht, Arbeitsvertrag, Arbeitsunfall, Rente\n- Werkstatt für behinderte Menschen\n- Behindertenkonvention der Vereinten Nationen (UN)\n- Ausländer\n- Haager Übereinkommen\n- Altenheim\n- Betreutes Wohnen\n- Wohn- und Betreuungsvertragsgesetz"
+      "text": "- Vulnerabilität, Elektronische Patientenakte, Notfalldaten\n- Eingliederungshilfe, Assistenzleistungen, Gemeinwohlorientierung\n- Vertretung gegenüber Behörden\n- Personalausweis, elektronischer Identitätsnachweis, Personenstand\n- Vertrauensperson\n- Unterstützungspflicht\n- Digitale Barrierefreiheit, Nutzungspflicht\n- Inklusionsbetrieb, Anzeigepflicht, Arbeitsvertrag, Arbeitsunfall, Rente\n- Werkstatt für behinderte Menschen\n- Behindertenkonvention der Vereinten Nationen (UN)\n- Ausländer\n- Haager Übereinkommen\n- Altenheim\n- Betreutes Wohnen\n- Wohn- und Betreuungsvertragsgesetz"
     },
     {
       "decisions": [],
@@ -141,7 +142,7 @@
     }
   ],
   "slug": "schwerbehindertenausweis",
-  "timestamp": "2026-05-08T13:44:15Z",
+  "timestamp": "2026-12-18T11:14:18Z",
   "title": "Schwerbehindertenausweis",
   "wikipedia_links": []
 }

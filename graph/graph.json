@@ -130830,6 +130830,13 @@
       "relation": "links_to",
       "source": "art:schwerbehindertenausweis",
       "source_file": "articles/39272.json",
+      "target": "art:gemeinwohlorientierung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:schwerbehindertenausweis",
+      "source_file": "articles/39272.json",
       "target": "art:haager-übereinkommen"
     },
     {
@@ -145069,6 +145076,13 @@
       "source": "art:gemeinwohlorientierung",
       "source_file": "articles/39326.json",
       "target": "art:schweigepflicht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:gemeinwohlorientierung",
+      "source_file": "articles/39326.json",
+      "target": "art:schwerbehindertenausweis"
     },
     {
       "confidence": "EXTRACTED",

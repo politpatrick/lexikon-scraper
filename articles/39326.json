@@ -39,6 +39,7 @@
     "rundfunkbeitrag",
     "schenkung",
     "schweigepflicht",
+    "schwerbehindertenausweis",
     "subsidiaritätsprinzip",
     "unterstützungspflicht",
     "verbraucherstreitbeilegung",
@@ -123,7 +124,7 @@
     }
   ],
   "pageid": 39326,
-  "revid": 66984,
+  "revid": 66990,
   "sections": [
     {
       "decisions": [],
@@ -206,7 +207,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Gesundheitsdatennutzungsgesetz, Grundrechte, Betreuungsarbeitsgemeinschaft, Querschnittsaufgaben\n- erweiterte Unterstützung, Unterstützungspflicht, Personenstand, Kindschaftsrecht, Verhältnismäßigkeitsprinzip\n- digitale Barrierefreiheit, Rundfunkbeitrag, Vulnerabilität, Interoperabilität\n- Mittellosigkeit, Eidesstattliche Versicherung, Schweigepflicht\n- Schenkung, Wohnungsauflösung, Rundfunkbeitrag\n- IT-Sicherheit, Datenschutz, Zugangsrecht, Rechtsmittel, Diskriminierungsverbot\n- Verbraucherstreitbeilegung, Wahlrecht, Informationspflicht\n- Inklusionsbetrieb, Kirchenaustritt"
+      "text": "- Gesundheitsdatennutzungsgesetz, Grundrechte, Betreuungsarbeitsgemeinschaft, Querschnittsaufgaben\n- erweiterte Unterstützung, Unterstützungspflicht, Personenstand, Kindschaftsrecht, Verhältnismäßigkeitsprinzip\n- digitale Barrierefreiheit, Rundfunkbeitrag, Vulnerabilität, Interoperabilität, Schwerbehindertenausweis\n- Mittellosigkeit, Eidesstattliche Versicherung, Schweigepflicht\n- Schenkung, Wohnungsauflösung, Rundfunkbeitrag\n- IT-Sicherheit, Datenschutz, Zugangsrecht, Rechtsmittel, Diskriminierungsverbot\n- Verbraucherstreitbeilegung, Wahlrecht, Informationspflicht\n- Inklusionsbetrieb, Kirchenaustritt"
     },
     {
       "decisions": [],
@@ -218,7 +219,7 @@
     }
   ],
   "slug": "gemeinwohlorientierung",
-  "timestamp": "2026-12-16T12:17:00Z",
+  "timestamp": "2026-12-18T11:15:08Z",
   "title": "Gemeinwohlorientierung",
   "wikipedia_links": []
 }
