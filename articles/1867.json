@@ -72,12 +72,14 @@
     }
   ],
   "external_links": [
-    "http://www.bundesverfassungsgericht.de/entscheidungen/rk19990113_1bvr190995.html"
+    "http://www.bundesverfassungsgericht.de/entscheidungen/rk19990113_1bvr190995.html",
+    "https://www.lexikon-betreuungsrecht.de/Besonderer_Vertreter_im_Verwaltungsverfahren#Verwaltungsakt"
   ],
   "images": [],
   "internal_links": [
     "amtspflichtverletzung",
     "anzeigepflicht",
+    "arbeitsvertrag",
     "aufwandspauschale",
     "aufwendungsersatz",
     "behördenbetreuer",
@@ -239,7 +241,7 @@
     }
   ],
   "pageid": 1867,
-  "revid": 66503,
+  "revid": 66996,
   "sections": [
     {
       "decisions": [],
@@ -390,7 +392,7 @@
     }
   ],
   "slug": "beamte-als-betreuer",
-  "timestamp": "2026-10-28T14:29:13Z",
+  "timestamp": "2026-12-20T10:28:47Z",
   "title": "Beamte als Betreuer",
   "wikipedia_links": []
 }

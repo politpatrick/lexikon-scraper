@@ -256,6 +256,7 @@
     "http://www3.justiz.rlp.de/rechtspr/DisplayUrteil_neu.asp?rowguid={FDB9D41D-B38C-42C1-B2E4-C924E986A31B}",
     "https://www.allianz.de/content/dam/onemarketing/azde/azd/pdfs/recht-und-eigentum/rechtschutzversicherung/arbeitsvertrag-kuendigen/arbeitsvertrag-kuendigen-muster.pdf",
     "https://www.amazon.de/Keine-Angst-vorm-Arbeitsrecht-Interessenvertretung/dp/3766366254",
+    "https://www.lexikon-betreuungsrecht.de/Postkontrolle#Zustellung",
     "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Formulare/gewerblich/muster-arbeitsvertrag-gewerbe.html"
   ],
   "images": [],
@@ -266,6 +267,7 @@
     "aufgabenkreis",
     "auskunftspflicht",
     "bankvollmacht",
+    "beamte-als-betreuer",
     "betreuerbestellung",
     "betreuerhaftung",
     "betreuungsgericht",
@@ -596,7 +598,7 @@
     }
   ],
   "pageid": 2142,
-  "revid": 66488,
+  "revid": 66997,
   "sections": [
     {
       "decisions": [],
@@ -775,7 +777,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Inklusionsbetrieb, Auskunftspflicht, Arbeitsunfall\n- Werkstatt für behinderte Menschen, Schwerbehindertenausweis, Pflegeversicherung\n- Anzeigepflicht\n- Geheimhaltungspflicht\n- Unterstützungspflicht, erweiterte Unterstützung, Assistenzleistungen\n- Girokonto, Freibetrag\n- Eingliederungshilfe\n- Bankvollmacht"
+      "text": "- Inklusionsbetrieb, Auskunftspflicht, Arbeitsunfall\n- Werkstatt für behinderte Menschen, Schwerbehindertenausweis, Pflegeversicherung\n- Anzeigepflicht, Beamte als Betreuer\n- Geheimhaltungspflicht\n- Unterstützungspflicht, erweiterte Unterstützung, Assistenzleistungen\n- Girokonto, Freibetrag\n- Eingliederungshilfe\n- Bankvollmacht"
     },
     {
       "decisions": [],
@@ -803,7 +805,7 @@
     }
   ],
   "slug": "arbeitsvertrag",
-  "timestamp": "2026-10-28T14:11:38Z",
+  "timestamp": "2026-12-20T10:29:31Z",
   "title": "Arbeitsvertrag",
   "wikipedia_links": [
     "de:Arbeitsverhältnis",

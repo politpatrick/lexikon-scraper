@@ -79765,6 +79765,13 @@
       "relation": "links_to",
       "source": "art:beamte-als-betreuer",
       "source_file": "articles/1867.json",
+      "target": "art:arbeitsvertrag"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:beamte-als-betreuer",
+      "source_file": "articles/1867.json",
       "target": "art:aufwandspauschale"
     },
     {
@@ -80137,6 +80144,13 @@
       "source": "art:beamte-als-betreuer",
       "source_file": "articles/1867.json",
       "target": "ext:www.bundesverfassungsgericht.de"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:beamte-als-betreuer",
+      "source_file": "articles/1867.json",
+      "target": "ext:www.lexikon-betreuungsrecht.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -107114,6 +107128,13 @@
       "relation": "links_to",
       "source": "art:arbeitsvertrag",
       "source_file": "articles/2142.json",
+      "target": "art:beamte-als-betreuer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:arbeitsvertrag",
+      "source_file": "articles/2142.json",
       "target": "art:betreuerbestellung"
     },
     {
@@ -107773,6 +107794,13 @@
       "source": "art:arbeitsvertrag",
       "source_file": "articles/2142.json",
       "target": "ext:www.allianz.de"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:arbeitsvertrag",
+      "source_file": "articles/2142.json",
+      "target": "ext:www.lexikon-betreuungsrecht.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -132720,6 +132748,13 @@
       "relation": "links_to",
       "source": "art:inklusionsbetrieb",
       "source_file": "articles/39278.json",
+      "target": "art:postkontrolle"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:inklusionsbetrieb",
+      "source_file": "articles/39278.json",
       "target": "art:psychisch-kranken-gesetz"
     },
     {
@@ -142388,6 +142423,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:ausländer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:beamte-als-betreuer"
     },
     {
       "confidence": "EXTRACTED",
