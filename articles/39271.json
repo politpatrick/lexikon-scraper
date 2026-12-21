@@ -49,6 +49,7 @@
     "einwilligungsfähigkeit",
     "erweiterte-unterstützung",
     "forensik",
+    "gemeinwohlorientierung",
     "genehmigung-der-heilbehandlung",
     "gewaltschutzanordnung",
     "grundrechte",
@@ -140,7 +141,7 @@
     }
   ],
   "pageid": 39271,
-  "revid": 66357,
+  "revid": 67007,
   "sections": [
     {
       "decisions": [
@@ -185,11 +186,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Mitwirkungspflicht\n- Eidesstattliche Versicherung, Vermögensverzeichnis, Schuldnerverzeichnis\n- Vertretung gegenüber Behörden\n- Betreuungsverfahren, ordre public, Polizeirecht, Abschiebung\n- Einstweilige Anordnung\n- Vorläufiger Betreuer\n- Behördenbetreuer\n- Betreuungsgerichtshilfe, Forensik, Genehmigung der Heilbehandlung\n- Querschnittsaufgaben\n- Betreuungsarbeitsgemeinschaft, Beratung\n- Unterstützungspflicht, erweiterte Unterstützung\n- Mitteilungspflicht\n- Amtspflichtverletzung\n- Grundrechte, Diskriminierungsverbot\n- Gewaltschutzanordnung\n- Eherecht und Betreuung, Personenstand, Betreuerbestellung\n- intellektuelle Beeinträchtigung, Einwilligungsfähigkeit"
+      "text": "- Mitwirkungspflicht\n- Eidesstattliche Versicherung, Vermögensverzeichnis, Schuldnerverzeichnis\n- Vertretung gegenüber Behörden\n- Betreuungsverfahren, ordre public, Polizeirecht, Abschiebung\n- Einstweilige Anordnung\n- Vorläufiger Betreuer\n- Behördenbetreuer\n- Betreuungsgerichtshilfe, Forensik, Genehmigung der Heilbehandlung\n- Querschnittsaufgaben\n- Betreuungsarbeitsgemeinschaft, Beratung\n- Unterstützungspflicht, erweiterte Unterstützung\n- Mitteilungspflicht\n- Amtspflichtverletzung\n- Grundrechte, Diskriminierungsverbot\n- Gewaltschutzanordnung\n- Eherecht und Betreuung, Personenstand, Betreuerbestellung, Gemeinwohlorientierung\n- intellektuelle Beeinträchtigung, Einwilligungsfähigkeit"
     }
   ],
   "slug": "amtsermittlungspflicht",
-  "timestamp": "2026-10-16T10:08:20Z",
+  "timestamp": "2026-12-21T10:38:23Z",
   "title": "Amtsermittlungspflicht",
   "wikipedia_links": []
 }

@@ -129,7 +129,8 @@
     "verfahrenspfleger",
     "vorläufiger-betreuer",
     "vorsorgevollmacht",
-    "zwangsbehandlung"
+    "zwangsbehandlung",
+    "überprüfungsfrist"
   ],
   "norms": [
     {
@@ -332,7 +333,7 @@
     }
   ],
   "pageid": 1553,
-  "revid": 66903,
+  "revid": 67003,
   "sections": [
     {
       "decisions": [],
@@ -409,7 +410,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Rechtsweg in Deutschland, vorläufiger Betreuer\n- Amtsermittlungspflicht\n- Freier Wille, Ehefähigkeit\n- Gewaltschutzanordnung, Forensik, Sozialhilfe, Rente\n- Rechtsmittel\n- Grundrechte, Diskriminierungsverbot\n- Angehörigenvertretungsrecht, Erbschaft\n- ordre public\n- Rechtspfleger, Beratung\n- Beaufsichtigung, Anhörung\n- Amtspflichtverletzung\n- Sozialpsychiatrischer Dienst, Unterbringungsverfahren, Unterbringung"
+      "text": "- Rechtsweg in Deutschland, vorläufiger Betreuer, Überprüfungsfrist\n- Amtsermittlungspflicht\n- Freier Wille, Ehefähigkeit\n- Gewaltschutzanordnung, Forensik, Sozialhilfe, Rente\n- Rechtsmittel\n- Grundrechte, Diskriminierungsverbot\n- Angehörigenvertretungsrecht, Erbschaft\n- ordre public\n- Rechtspfleger, Beratung\n- Beaufsichtigung, Anhörung\n- Amtspflichtverletzung\n- Sozialpsychiatrischer Dienst, Unterbringungsverfahren, Unterbringung"
     },
     {
       "decisions": [],
@@ -421,7 +422,7 @@
     }
   ],
   "slug": "einstweilige-anordnung",
-  "timestamp": "2026-11-19T10:31:11Z",
+  "timestamp": "2026-12-20T14:52:22Z",
   "title": "Einstweilige Anordnung",
   "wikipedia_links": []
 }

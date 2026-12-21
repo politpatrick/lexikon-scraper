@@ -6,19 +6,25 @@
   "category_links": [],
   "dead_links": [],
   "decisions": [],
-  "external_links": [],
+  "external_links": [
+    "https://www.lexikon-betreuungsrecht.de/Besonderer_Vertreter_im_Verwaltungsverfahren#Verwaltungsakt"
+  ],
   "images": [],
   "internal_links": [
     "anregung-der-betreuerbestellung",
     "aufhebung-der-betreuung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerbestellung",
     "betreuungsgesetz",
     "betreuungsverfahren",
     "dauervergütung",
     "einstweilige-anordnung",
     "einwilligungsvorbehalt",
+    "forensik",
     "gerichtsbeschluss",
+    "mitwirkungspflicht",
     "sachverständigengutachten",
+    "sozialhilfe",
     "unterbringung",
     "unterbringungsverfahren",
     "verlängerung-der-betreuung",
@@ -91,7 +97,7 @@
     }
   ],
   "pageid": 39320,
-  "revid": 65868,
+  "revid": 67005,
   "sections": [
     {
       "decisions": [],
@@ -100,6 +106,14 @@
         "Einleitung"
       ],
       "text": "In Betreuungs- und Unterbringungssachen gibt es unterschiedliche Fristsetzungen."
+    },
+    {
+      "decisions": [],
+      "norms": [],
+      "path": [
+        "Rechtsbegriff Befristung"
+      ],
+      "text": "Die Befristung stellt eine rechtliche Zeitbestimmung dar. Durch einen befristeten Verwaltungsakt wird das Ende der Rechtswirkung von einem notwendigerweise eintretenden Ereignis, dem Fristende, abhängig gemacht. Das zukünftige, gewisse Ereignis tritt nach Ablauf der Frist ein (= auflösende Bedingung) und führt dazu, dass der Verwaltungsakt (z.B. der Sozialhilfebescheid oder die Betreuerbestellung) in bestimmten Zeitabständen von der zuständigen Behörde überprüft und neu erlassen werden muss, was in der Regel Verwaltungsarbeit und Mitwirkungspflicht bedeutet."
     },
     {
       "decisions": [],
@@ -132,11 +146,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Anregung der Betreuerbestellung\n- vorläufiger Betreuer, Aufhebung der Betreuung\n- Verlängerung der Betreuung, Gerichtsbeschluss\n- Betreuungsgesetz, Betreuungsverfahren"
+      "text": "- Anregung der Betreuerbestellung\n- vorläufiger Betreuer, Aufhebung der Betreuung\n- Verlängerung der Betreuung, Gerichtsbeschluss, Forensik\n- Betreuungsgesetz, Betreuungsverfahren, Besonderer Vertreter im Verwaltungsverfahren"
     }
   ],
   "slug": "überprüfungsfrist",
-  "timestamp": "2026-06-23T12:44:18Z",
+  "timestamp": "2026-12-20T14:54:47Z",
   "title": "Überprüfungsfrist",
   "wikipedia_links": []
 }

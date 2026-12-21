@@ -49,7 +49,8 @@
     "verbraucherstreitbeilegung",
     "verhältnismäßigkeitsprinzip",
     "vermögensverzeichnis",
-    "vertretung-gegenüber-behörden"
+    "vertretung-gegenüber-behörden",
+    "überprüfungsfrist"
   ],
   "norms": [
     {
@@ -207,7 +208,7 @@
     }
   ],
   "pageid": 39259,
-  "revid": 66955,
+  "revid": 67000,
   "sections": [
     {
       "decisions": [],
@@ -291,11 +292,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "-Ausführliche Darstellung (Rechtsanwalt Nippel)\n-Sozialhilfe, Verhältnismäßigkeitsprinzip\n-Mittellosigkeit, Rente\n-Eidesstattliche Versicherung, Vermögensverzeichnis, Schuldnerverzeichnis\n-Vertretung gegenüber Behörden, Amtspflichtverletzung, Besonderer Vertreter im Verwaltungsverfahren\n-Verbraucherstreitbeilegung\n-Registrierung\n-Informationspflicht\n-Personalausweis, elektronischer Identitätsnachweis, Personenstand\n-Grundrechte, Diskriminierungsverbot\n-Datenschutz, IT-Sicherheit\n-Amtsermittlungspflicht, Forensik\n-Unterstützungspflicht\n-Nutzungspflicht"
+      "text": "-Ausführliche Darstellung (Rechtsanwalt Nippel)\n-Sozialhilfe, Verhältnismäßigkeitsprinzip\n-Mittellosigkeit, Rente\n-Eidesstattliche Versicherung, Vermögensverzeichnis, Schuldnerverzeichnis\n-Vertretung gegenüber Behörden, Amtspflichtverletzung, Besonderer Vertreter im Verwaltungsverfahren\n-Verbraucherstreitbeilegung\n-Registrierung\n-Informationspflicht\n-Personalausweis, elektronischer Identitätsnachweis, Personenstand\n-Grundrechte, Diskriminierungsverbot\n-Datenschutz, IT-Sicherheit\n-Amtsermittlungspflicht, Forensik, Überprüfungsfrist\n-Unterstützungspflicht\n-Nutzungspflicht"
     }
   ],
   "slug": "mitwirkungspflicht",
-  "timestamp": "2026-12-06T10:37:39Z",
+  "timestamp": "2026-12-20T12:44:29Z",
   "title": "Mitwirkungspflicht",
   "wikipedia_links": []
 }

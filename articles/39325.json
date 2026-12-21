@@ -54,7 +54,8 @@
     "waffenbesitz",
     "wahlrecht",
     "zug-um-zug-leistung",
-    "zwangsbehandlung"
+    "zwangsbehandlung",
+    "überprüfungsfrist"
   ],
   "norms": [
     {
@@ -131,7 +132,7 @@
     }
   ],
   "pageid": 39325,
-  "revid": 66902,
+  "revid": 67004,
   "sections": [
     {
       "decisions": [],
@@ -226,11 +227,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Sachverständigengutachten, Rechtsprechung zum Sachverständigengutachten, Gesetzgebung\n- Elektronisches Gerichts- und Verwaltungspostfach, Elektronischer Identitätsnachweis\n- Prozessführung, Begleitforschung, Behindertenkonvention, Verhältnismäßigkeitsprinzip, Rechtsmittel\n- Psychisch-Kranken-Gesetz, Sozialpsychiatrischer Dienst, Medizinische Begriffe, Arztzeugnis, Zwangsbehandlung, Gewaltschutzanordnung, Waffenbesitz\n- Betreuungsgerichtshilfe, Vorführung, Amtsermittlungspflicht, Amtspflichtverletzung, Gerichtskosten\n- Genehmigung der Heilbehandlung, Unterstützungspflicht, Vulnerabilität\n- Zug-um-Zug-Leistung, Einstweilige Anordnung\n- Wahlrecht, Globales Nachhaltigkeitsziel 10\n- Was ist neu?"
+      "text": "- Sachverständigengutachten, Rechtsprechung zum Sachverständigengutachten, Gesetzgebung\n- Elektronisches Gerichts- und Verwaltungspostfach, Elektronischer Identitätsnachweis\n- Prozessführung, Begleitforschung, Behindertenkonvention, Verhältnismäßigkeitsprinzip, Rechtsmittel\n- Psychisch-Kranken-Gesetz, Sozialpsychiatrischer Dienst, Medizinische Begriffe, Arztzeugnis, Zwangsbehandlung, Gewaltschutzanordnung, Waffenbesitz\n- Betreuungsgerichtshilfe, Vorführung, Amtsermittlungspflicht, Amtspflichtverletzung, Gerichtskosten, Überprüfungsfrist\n- Genehmigung der Heilbehandlung, Unterstützungspflicht, Vulnerabilität\n- Zug-um-Zug-Leistung, Einstweilige Anordnung\n- Wahlrecht, Globales Nachhaltigkeitsziel 10\n- Was ist neu?"
     }
   ],
   "slug": "forensik",
-  "timestamp": "2026-11-18T12:02:26Z",
+  "timestamp": "2026-12-20T14:53:38Z",
   "title": "Forensik",
   "wikipedia_links": []
 }

@@ -8453,6 +8453,13 @@
     },
     {
       "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:einstweilige-anordnung",
+      "source_file": "articles/1553.json",
+      "target": "art:überprüfungsfrist"
+    },
+    {
+      "confidence": "EXTRACTED",
       "relation": "in_category",
       "source": "art:einstweilige-anordnung",
       "source_file": "articles/1553.json",
@@ -127530,6 +127537,13 @@
     },
     {
       "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:mitwirkungspflicht",
+      "source_file": "articles/39259.json",
+      "target": "art:überprüfungsfrist"
+    },
+    {
+      "confidence": "EXTRACTED",
       "relation": "in_category",
       "source": "art:mitwirkungspflicht",
       "source_file": "articles/39259.json",
@@ -130530,6 +130544,13 @@
       "source": "art:amtsermittlungspflicht",
       "source_file": "articles/39271.json",
       "target": "art:forensik"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:amtsermittlungspflicht",
+      "source_file": "articles/39271.json",
+      "target": "art:gemeinwohlorientierung"
     },
     {
       "confidence": "EXTRACTED",
@@ -143682,6 +143703,13 @@
       "relation": "links_to",
       "source": "art:überprüfungsfrist",
       "source_file": "articles/39320.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:überprüfungsfrist",
+      "source_file": "articles/39320.json",
       "target": "art:betreuerbestellung"
     },
     {
@@ -143724,6 +143752,13 @@
       "relation": "links_to",
       "source": "art:überprüfungsfrist",
       "source_file": "articles/39320.json",
+      "target": "art:forensik"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:überprüfungsfrist",
+      "source_file": "articles/39320.json",
       "target": "art:gerichtsbeschluss"
     },
     {
@@ -143731,7 +143766,21 @@
       "relation": "links_to",
       "source": "art:überprüfungsfrist",
       "source_file": "articles/39320.json",
+      "target": "art:mitwirkungspflicht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:überprüfungsfrist",
+      "source_file": "articles/39320.json",
       "target": "art:sachverständigengutachten"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:überprüfungsfrist",
+      "source_file": "articles/39320.json",
+      "target": "art:sozialhilfe"
     },
     {
       "confidence": "EXTRACTED",
@@ -143830,6 +143879,13 @@
       "source": "art:überprüfungsfrist",
       "source_file": "articles/39320.json",
       "target": "norm:FamFG§333"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:überprüfungsfrist",
+      "source_file": "articles/39320.json",
+      "target": "ext:www.lexikon-betreuungsrecht.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -144859,6 +144915,13 @@
       "source": "art:forensik",
       "source_file": "articles/39325.json",
       "target": "art:zwangsbehandlung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:forensik",
+      "source_file": "articles/39325.json",
+      "target": "art:überprüfungsfrist"
     },
     {
       "confidence": "EXTRACTED",
