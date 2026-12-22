@@ -3,8 +3,8 @@
 ## Kennzahlen
 
 - Artikel: 317
-- Knoten: 5221 (art: 317, cat: 30, dec: 2565, ext: 579, norm: 1730)
-- Kanten: 21011 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5220, in_category: 557, links_to: 9929, references_external: 1421, superseded_by: 68)
+- Knoten: 5222 (art: 317, cat: 30, dec: 2565, ext: 580, norm: 1730)
+- Kanten: 21012 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5220, in_category: 557, links_to: 9929, references_external: 1422, superseded_by: 68)
 - Wikipedia-Links: 1444
 - Bilder: 5
 - Tote interne Links: 15 (verschiedene Ziele: 12)

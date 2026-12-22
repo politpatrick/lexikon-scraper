@@ -75131,6 +75131,13 @@
       "relation": "references_external",
       "source": "art:ausbildung",
       "source_file": "articles/1821.json",
+      "target": "ext:www.betreulab.de"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:ausbildung",
+      "source_file": "articles/1821.json",
       "target": "ext:www.bgt-ev.de"
     },
     {
@@ -165759,6 +165766,12 @@
       "id": "ext:www.betreuerlexikon.de",
       "label": "www.betreuerlexikon.de",
       "source_file": "articles/2350.json"
+    },
+    {
+      "file_type": "concept",
+      "id": "ext:www.betreulab.de",
+      "label": "www.betreulab.de",
+      "source_file": "articles/1821.json"
     },
     {
       "file_type": "concept",
