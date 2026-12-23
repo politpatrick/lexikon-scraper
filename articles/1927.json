@@ -9,6 +9,7 @@
   "images": [],
   "internal_links": [
     "anhörung",
+    "ausbildung",
     "beaufsichtigung",
     "besonderer-vertreter-im-verwaltungsverfahren",
     "betreutes-wohnen",
@@ -87,7 +88,7 @@
     }
   ],
   "pageid": 1927,
-  "revid": 66861,
+  "revid": 67012,
   "sections": [
     {
       "decisions": [],
@@ -151,11 +152,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Grundrechte, Diskriminierungsverbot, Mitwirkungspflicht, Gemeinwohlorientierung\n- Grundstück, Selbstverwaltung der deutschen Gemeinden, Föderalismus\n- Rechtsweg in Deutschland, Prozesspfleger, Prozessführung, Rechtsprechung\n- Polizeirecht, ordre public, Forensik\n- Anhörung, Einwilligungsfähigkeit, Vorführung\n- Unterstützungspflicht, Verfahrenspfleger, Besonderer Vertreter im Verwaltungsverfahren\n- Beaufsichtigung, Datenschutz, IT-Sicherheit\n- Kontrollbetreuer\n- Vollmachtswiderruf\n- unterbringungsähnliche Maßnahme\n- Maßregeln der Besserung und Sicherung\n- Betreuungsgesetz, Beaufsichtigung\n- Betreutes Wohnen\n- Heimmitarbeiter als Betreuer\n- Sterbehilfe\n- Sterilisation\n- Ehefähigkeit\n- Umgangsbestimmung\n- Erörterungsgespräch\n- Was ist neu?"
+      "text": "- Grundrechte, Diskriminierungsverbot, Mitwirkungspflicht, Gemeinwohlorientierung\n- Grundstück, Selbstverwaltung der deutschen Gemeinden, Föderalismus\n- Rechtsweg in Deutschland, Prozesspfleger, Prozessführung, Rechtsprechung\n- Polizeirecht, ordre public, Forensik\n- Anhörung, Einwilligungsfähigkeit, Vorführung\n- Unterstützungspflicht, Verfahrenspfleger, Besonderer Vertreter im Verwaltungsverfahren\n- Beaufsichtigung, Datenschutz, IT-Sicherheit\n- Kontrollbetreuer\n- Vollmachtswiderruf\n- unterbringungsähnliche Maßnahme\n- Maßregeln der Besserung und Sicherung\n- Betreuungsgesetz, Beaufsichtigung, Ausbildung\n- Betreutes Wohnen\n- Heimmitarbeiter als Betreuer\n- Sterbehilfe\n- Sterilisation\n- Ehefähigkeit\n- Umgangsbestimmung\n- Erörterungsgespräch\n- Was ist neu?"
     }
   ],
   "slug": "verhältnismäßigkeitsprinzip",
-  "timestamp": "2026-11-11T09:19:53Z",
+  "timestamp": "2026-12-23T10:11:38Z",
   "title": "Verhältnismäßigkeitsprinzip",
   "wikipedia_links": []
 }

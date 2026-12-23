@@ -240,6 +240,7 @@
   "images": [],
   "internal_links": [
     "allgemeines",
+    "amtsermittlungspflicht",
     "amtspflichtverletzung",
     "anhörung",
     "anzeigepflicht",
@@ -454,7 +455,7 @@
     }
   ],
   "pageid": 1570,
-  "revid": 66831,
+  "revid": 67009,
   "sections": [
     {
       "decisions": [],
@@ -542,7 +543,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Vulnerabilität, Unterstützungspflicht, Einwilligungsfähigkeit, Grundrechte, ordre public, Betreuungsvoraussetzung, Geschäftsfähigkeit, Natürlicher Wille, Erörterungsgespräch, Selbstbestimmung, Ehefähigkeit, Gewaltschutzanordnung, Umgangsbestimmung, Anzeigepflicht, Maßregeln der Besserung und Sicherung, Betreuungsverfügung, Patientenverfügung, Vorsorgevollmacht, Vorsorgeregister, Prozessfähigkeit, Testierfähigkeit\n- Sterbehilfe, Sterbehilfedokumente, Gesundheitsdatennutzungsgesetz, Notfalldaten\n- Drittes Betreuungsrechtsänderungsgesetz\n- Gesetzgebung, Pflicht zur Betreuungsübernahme? Einverständniserklärung, Verhältnismäßigkeitsprinzip, Aufhebung der Betreuung\n- Betreuungsverfahren, Unterbringungsverfahren, Betreuungsarbeitsgemeinschaft, Forensik\n- Rechtsweg in Deutschland, Amtspflichtverletzung\n- digitale Barrierefreiheit, Spielwiese\n- Verbraucherstreitbeilegung, eidesstattliche Versicherung, Eherecht und Betreuung\n- Krankenversicherung, Pflegeversicherung, Rentenversicherung, Haftpflichtversicherung, Unfallversicherung"
+      "text": "- Vulnerabilität, Unterstützungspflicht, Einwilligungsfähigkeit, Grundrechte, ordre public, Betreuungsvoraussetzung, Geschäftsfähigkeit, Natürlicher Wille, Erörterungsgespräch, Selbstbestimmung, Ehefähigkeit, Gewaltschutzanordnung, Umgangsbestimmung, Anzeigepflicht, Maßregeln der Besserung und Sicherung, Betreuungsverfügung, Patientenverfügung, Vorsorgevollmacht, Vorsorgeregister, Prozessfähigkeit, Testierfähigkeit\n- Sterbehilfe, Sterbehilfedokumente, Gesundheitsdatennutzungsgesetz, Notfalldaten\n- Drittes Betreuungsrechtsänderungsgesetz\n- Gesetzgebung, Pflicht zur Betreuungsübernahme? Einverständniserklärung, Verhältnismäßigkeitsprinzip, Aufhebung der Betreuung\n- Betreuungsverfahren, Unterbringungsverfahren, Betreuungsarbeitsgemeinschaft, Forensik\n- Rechtsweg in Deutschland, Amtspflichtverletzung, Amtsermittlungspflicht\n- digitale Barrierefreiheit, Spielwiese\n- Verbraucherstreitbeilegung, eidesstattliche Versicherung, Eherecht und Betreuung\n- Krankenversicherung, Pflegeversicherung, Rentenversicherung, Haftpflichtversicherung, Unfallversicherung"
     },
     {
       "decisions": [],
@@ -572,7 +573,7 @@
     }
   ],
   "slug": "freier-wille",
-  "timestamp": "2026-11-07T10:13:45Z",
+  "timestamp": "2026-12-22T12:38:55Z",
   "title": "Freier Wille",
   "wikipedia_links": []
 }

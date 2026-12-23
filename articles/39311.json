@@ -36,6 +36,7 @@
     "amtsermittlungspflicht",
     "anzeigepflicht",
     "ausländer",
+    "bayern",
     "beamte-als-betreuer",
     "beaufsichtigung",
     "behördenbetreuer",
@@ -179,7 +180,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 66998,
+  "revid": 67010,
   "sections": [
     {
       "decisions": [],
@@ -208,7 +209,7 @@
       "path": [
         "Verwaltungsverfahrensgesetz (VwVfG)"
       ],
-      "text": "Das bundesdeutsche Verwaltungsverfahrensgesetz vom 25. Mai 1976 prägt bis heute als „Musterentwurf“ das allgemeine Verwaltungsrecht in Deutschland - auch für die sechzehn Bundesländer, die nach diesem Muster jeweils eigene Landesverwaltungsgesetze bzw. -ordnungen erlassen haben. Das VwVfG trat am 01.01.1977 für die westlichen elf Bundesländer in Kraft, für die fünf östlichen Bundesländer erst nach der deutschen Wiedervereinigung im Jahr 1990 (siehe unter Neu). Das Bundesverwaltungsverfahrensgesetz gilt grundsätzlich für die gesamte öffentlich-rechtliche Verwaltungstätigkeit aller Bundesbehörden sowie manchmal auch für Landesbehörden zum Zweck der Vereinheitlichung der verschiedenen ungeschriebenen allgemeinen Grundsätze des Verwaltungsrechts vor Ort.\n\nAls Übergangsregelung für die fünf neuen Bundesländer sah der Einigungsvertrag vor, dass das VwVfG des Bundes solange für die Ausführung von Landesrecht durch die Landesbehörden anzuwenden ist, solange noch keine eigenen Landesverwaltungsverfahrensgesetze erlassen waren. Diese Übergangsregelung war befristet bis zum 31.12.1992. Es gilt im deutschen Verwaltungsrecht wegen des Föderalismus das Subsidiaritätsprinzip, d.h. das VwVfG kommt für die Rechtsprechung nur dann zur Anwendung, wenn keine spezialgesetzlichen Regelungen als formelle Gesetze oder Rechtsverordnungen mit inhaltsgleichen oder entgegenstehenden Bestimmungen erlassen wurden."
+      "text": "Das bundesdeutsche Verwaltungsverfahrensgesetz vom 25. Mai 1976 prägt bis heute als „Musterentwurf“ das allgemeine Verwaltungsrecht in Deutschland - auch für die sechzehn Bundesländer, die nach diesem Muster jeweils eigene Landesverwaltungsgesetze bzw. -ordnungen erlassen haben. Das VwVfG trat am 01.01.1977 für die westlichen elf Bundesländer in Kraft, für die fünf östlichen Bundesländer erst nach der deutschen Wiedervereinigung im Jahr 1990 (siehe unter Neu). Das Bundesverwaltungsverfahrensgesetz gilt grundsätzlich für die gesamte öffentlich-rechtliche Verwaltungstätigkeit aller Bundesbehörden sowie manchmal auch für Landesbehörden zum Zweck der Vereinheitlichung der verschiedenen ungeschriebenen allgemeinen Grundsätze des Verwaltungsrechts (= Observanz) vor Ort.\n\nUnter den ungeschriebenen allgemeinen Grundsätzen des Verwaltungsrechts verstehen die Deutschen auch dasjenige Gewohnheitsrecht, das sich bei den juristischen Personen des öffentlichen Rechts länderunterschiedlich entwickelt hatte und (noch) nicht in Satzungen eingegangen ist. Historisch begründet könnten sowohl die feudalistische Observanz aus den ehemaligen Königreichen (z.B. Bayern, Preußen, Württemberg u.a.) als auch die sozialistische Observanz aus der ehemaligen DDR immer noch eine (verfassungswidrige) Rolle spielen.\n\nAls Übergangsregelung für die fünf neuen Bundesländer sah der Einigungsvertrag vor, dass das VwVfG des Bundes solange für die Ausführung von Landesrecht durch die Landesbehörden anzuwenden ist, solange noch keine eigenen Landesverwaltungsverfahrensgesetze erlassen waren. Diese Übergangsregelung war befristet bis zum 31.12.1992. Es gilt im deutschen Verwaltungsrecht wegen des Föderalismus das Subsidiaritätsprinzip, d.h. das VwVfG kommt für die Rechtsprechung nur dann zur Anwendung, wenn keine spezialgesetzlichen Regelungen als formelle Gesetze oder Rechtsverordnungen mit inhaltsgleichen oder entgegenstehenden Bestimmungen erlassen wurden."
     },
     {
       "decisions": [],
@@ -280,7 +281,7 @@
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-20T10:31:19Z",
+  "timestamp": "2026-12-23T10:08:10Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

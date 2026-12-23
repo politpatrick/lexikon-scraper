@@ -10647,6 +10647,13 @@
       "relation": "links_to",
       "source": "art:freier-wille",
       "source_file": "articles/1570.json",
+      "target": "art:amtsermittlungspflicht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:freier-wille",
+      "source_file": "articles/1570.json",
       "target": "art:amtspflichtverletzung"
     },
     {
@@ -83755,6 +83762,13 @@
       "relation": "links_to",
       "source": "art:verhältnismäßigkeitsprinzip",
       "source_file": "articles/1927.json",
+      "target": "art:ausbildung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:verhältnismäßigkeitsprinzip",
+      "source_file": "articles/1927.json",
       "target": "art:beaufsichtigung"
     },
     {
@@ -135499,6 +135513,13 @@
       "relation": "links_to",
       "source": "art:subsidiaritätsprinzip",
       "source_file": "articles/39285.json",
+      "target": "art:ausbildung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:subsidiaritätsprinzip",
+      "source_file": "articles/39285.json",
       "target": "art:ausländer"
     },
     {
@@ -142451,6 +142472,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:ausländer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:bayern"
     },
     {
       "confidence": "EXTRACTED",
