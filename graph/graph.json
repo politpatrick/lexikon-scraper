@@ -133483,6 +133483,13 @@
       "relation": "links_to",
       "source": "art:diskriminierungsverbot",
       "source_file": "articles/39281.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:diskriminierungsverbot",
+      "source_file": "articles/39281.json",
       "target": "art:bestattung"
     },
     {
@@ -133861,13 +133868,6 @@
       "relation": "references_external",
       "source": "art:diskriminierungsverbot",
       "source_file": "articles/39281.json",
-      "target": "ext:mffki.rlp.de"
-    },
-    {
-      "confidence": "EXTRACTED",
-      "relation": "references_external",
-      "source": "art:diskriminierungsverbot",
-      "source_file": "articles/39281.json",
       "target": "ext:mgs.brandenburg.de"
     },
     {
@@ -133904,13 +133904,6 @@
       "source": "art:diskriminierungsverbot",
       "source_file": "articles/39281.json",
       "target": "ext:www.berlin.de"
-    },
-    {
-      "confidence": "EXTRACTED",
-      "relation": "references_external",
-      "source": "art:diskriminierungsverbot",
-      "source_file": "articles/39281.json",
-      "target": "ext:www.landtag.ltsh.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -142507,6 +142500,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:betreuungsgericht"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:diskriminierungsverbot"
     },
     {
       "confidence": "EXTRACTED",
@@ -165161,12 +165161,6 @@
     },
     {
       "file_type": "concept",
-      "id": "ext:mffki.rlp.de",
-      "label": "mffki.rlp.de",
-      "source_file": "articles/39281.json"
-    },
-    {
-      "file_type": "concept",
       "id": "ext:mgs.brandenburg.de",
       "label": "mgs.brandenburg.de",
       "source_file": "articles/39281.json"
@@ -167036,12 +167030,6 @@
       "id": "ext:www.landkreistag.de",
       "label": "www.landkreistag.de",
       "source_file": "articles/1681.json"
-    },
-    {
-      "file_type": "concept",
-      "id": "ext:www.landtag.ltsh.de",
-      "label": "www.landtag.ltsh.de",
-      "source_file": "articles/39281.json"
     },
     {
       "file_type": "concept",

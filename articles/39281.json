@@ -9,14 +9,12 @@
   "decisions": [],
   "external_links": [
     "https://antidiskriminierung.hessen.de",
-    "https://mffki.rlp.de/themen/vielfalt/antidiskriminierungsstelle",
     "https://mgs.brandenburg.de/mgs/de/ministerium/landesantidiskriminierungsstelle/#",
     "https://sozialministerium.baden-wuerttemberg.de/de/ministerium/lads-baden-wuerttemberg",
     "https://thueringen.de/fuer-buergerinnen/lads",
     "https://www.adb-sachsen.de/de",
     "https://www.antidiskriminierungsstelle.de",
-    "https://www.berlin.de/sen/lads/ueber-uns/aufgaben-ziele/",
-    "https://www.landtag.ltsh.de/beauftragte/bb-ad/"
+    "https://www.berlin.de/sen/lads/ueber-uns/aufgaben-ziele/"
   ],
   "images": [],
   "internal_links": [
@@ -27,6 +25,7 @@
     "baden-württemberg",
     "beaufsichtigung",
     "berlin",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "bestattung",
     "bestattungsvertrag",
     "brandenburg",
@@ -171,7 +170,7 @@
     }
   ],
   "pageid": 39281,
-  "revid": 66923,
+  "revid": 67019,
   "sections": [
     {
       "decisions": [],
@@ -275,7 +274,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Grundrechte, Wahlrecht, Selbstbestimmung\n- Amtsermittlungspflicht, Vermögensverzeichnis\n- Amtspflichtverletzung\n- Bestattung, Bestattungsvertrag\n- Kirchenaustritt, Personenstand\n- Widerspruchsrecht\n- Zugriffsrecht\n- Verhältnismäßigkeitsprinzip\n- Subsidiaritätsprinzip, Gemeinwohlorientierung\n- Vulnerabilität, Psychisch-Kranken-Gesetze, Sozialpsychiatrischer Dienst, Eingliederungshilfe\n- elektronische Patientenakte, e-Rezept, e-Rechnung\n- elektronisches Gerichts- und Verwaltungspostfach\n- Nutzungspflicht?\n- Gesundheitsdatennutzungsgesetz, Gesetzgebung\n- Vertrauensperson\n- Beaufsichtigung, Verfahrenspfleger\n- digitale Barrierefreiheit, Assistenzleistungen\n- ordre public, Polizeirecht\n- Was ist neu?"
+      "text": "- Grundrechte, Wahlrecht, Selbstbestimmung\n- Amtsermittlungspflicht, Vermögensverzeichnis\n- Amtspflichtverletzung\n- Bestattung, Bestattungsvertrag\n- Kirchenaustritt, Personenstand\n- Widerspruchsrecht\n- Zugriffsrecht\n- Verhältnismäßigkeitsprinzip\n- Subsidiaritätsprinzip, Gemeinwohlorientierung\n- Vulnerabilität, Psychisch-Kranken-Gesetze, Sozialpsychiatrischer Dienst, Eingliederungshilfe\n- elektronische Patientenakte, e-Rezept, e-Rechnung\n- elektronisches Gerichts- und Verwaltungspostfach\n- Nutzungspflicht?\n- Gesundheitsdatennutzungsgesetz, Gesetzgebung\n- Vertrauensperson\n- Beaufsichtigung, Verfahrenspfleger, Besonderer Vertreter im Verwaltungsverfahren\n- digitale Barrierefreiheit, Assistenzleistungen\n- ordre public, Polizeirecht\n- Was ist neu?"
     },
     {
       "decisions": [],
@@ -283,11 +282,11 @@
       "path": [
         "Weblinks"
       ],
-      "text": "- Internetseite der Antidiskriminierungsstelle des Bundes\n- Internetseite der Antidiskriminierungsstelle Baden-Württemberg\n- Internetseite der Antidiskriminierungsstelle Berlin\n- Internetseite der Antidiskriminierungsstelle Brandenburg\n- Internetseite der Antidiskriminierungsstelle Rheinland-Pfalz\n- Internetseite der Antidiskriminierungsstelle Hessen\n- Internetseite der Antidiskriminierungsstelle Sachsen\n- Internetseite der Antidiskriminierungsstelle Schleswig-Holstein\n- Internetseite der Antidiskriminierungsstelle Thüringen"
+      "text": "- Internetseite der Antidiskriminierungsstelle des Bundes\n- Internetseite der Antidiskriminierungsstelle Baden-Württemberg\n- Internetseite der Antidiskriminierungsstelle Berlin\n- Internetseite der Antidiskriminierungsstelle Brandenburg\n- Internetseite der Antidiskriminierungsstelle Hessen\n- Internetseite der Antidiskriminierungsstelle Sachsen\n- Internetseite der Antidiskriminierungsstelle Thüringen"
     }
   ],
   "slug": "diskriminierungsverbot",
-  "timestamp": "2026-11-24T12:07:21Z",
+  "timestamp": "2026-12-26T10:45:53Z",
   "title": "Diskriminierungsverbot",
   "wikipedia_links": []
 }

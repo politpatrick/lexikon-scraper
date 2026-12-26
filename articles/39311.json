@@ -41,6 +41,7 @@
     "beaufsichtigung",
     "behördenbetreuer",
     "betreuungsgericht",
+    "diskriminierungsverbot",
     "erweiterte-unterstützung",
     "forensik",
     "freier-wille",
@@ -180,7 +181,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 67010,
+  "revid": 67017,
   "sections": [
     {
       "decisions": [],
@@ -277,11 +278,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Behördenbetreuer, Beamte als Betreuer, Gesamtplanverfahren, Gemeinwohlorientierung, Erweiterte Unterstützung\n- Widerspruchsrecht, Mitwirkungspflicht, Anzeigepflicht"
+      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Behördenbetreuer, Beamte als Betreuer, Gesamtplanverfahren, Gemeinwohlorientierung, Erweiterte Unterstützung\n- Widerspruchsrecht, Mitwirkungspflicht, Anzeigepflicht\n- Diskriminierungsverbot"
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-23T10:08:10Z",
+  "timestamp": "2026-12-26T10:42:04Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }
