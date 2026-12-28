@@ -34,6 +34,7 @@
     "personenstand",
     "polizeirecht",
     "postkontrolle",
+    "rechtsanwalt",
     "rechtsverkehr-in-deutschland",
     "registrierung",
     "schwerbehindertenausweis",
@@ -80,7 +81,7 @@
     }
   ],
   "pageid": 39286,
-  "revid": 66324,
+  "revid": 67022,
   "sections": [
     {
       "decisions": [],
@@ -101,7 +102,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Personalausweis, Schwerbehindertenausweis, Personenstand\n- Betreuerausweis, gesetzlicher Vertreter, Vertretungsbefugnis\n- Betreuungsrechtsreform, Was ist neu?\n- e-Rezept, Medikationsplan, elektronische Patientenakte\n- Software, Formulare\n- digitale Barrierefreiheit, e-Rechnung\n- Informationspflicht\n- Interoperabilität\n- Datenschutz\n- IT-Sicherheit, Gemeinwohlorientierung\n- Registrierung\n- ordre public, Polizeirecht, Forensik\n- Rechtsverkehr in Deutschland, Postkontrolle\n- Strafprozess\n- Zugriffsrecht\n- Elektronisches Gerichts- und Verwaltungspostfach, Nutzungspflicht"
+      "text": "- Personalausweis, Schwerbehindertenausweis, Personenstand\n- Betreuerausweis, gesetzlicher Vertreter, Vertretungsbefugnis\n- Betreuungsrechtsreform, Was ist neu?\n- e-Rezept, Medikationsplan, elektronische Patientenakte\n- Software, Formulare\n- digitale Barrierefreiheit, e-Rechnung\n- Informationspflicht\n- Interoperabilität\n- Datenschutz\n- IT-Sicherheit, Gemeinwohlorientierung\n- Registrierung\n- ordre public, Polizeirecht, Forensik\n- Rechtsverkehr in Deutschland, Postkontrolle\n- Strafprozess, Rechtsanwalt\n- Zugriffsrecht\n- Elektronisches Gerichts- und Verwaltungspostfach, Nutzungspflicht"
     },
     {
       "decisions": [],
@@ -113,7 +114,7 @@
     }
   ],
   "slug": "elektronischer-identitätsnachweis",
-  "timestamp": "2026-10-12T12:33:27Z",
+  "timestamp": "2026-12-28T11:38:41Z",
   "title": "Elektronischer Identitätsnachweis",
   "wikipedia_links": []
 }

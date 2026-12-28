@@ -113834,6 +113834,13 @@
       "relation": "links_to",
       "source": "art:rechtsanwalt",
       "source_file": "articles/2237.json",
+      "target": "art:elektronischer-identitätsnachweis"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:rechtsanwalt",
+      "source_file": "articles/2237.json",
       "target": "art:elektronisches-gerichts--und-verwaltungspostfach"
     },
     {
@@ -130879,6 +130886,13 @@
       "relation": "links_to",
       "source": "art:schwerbehindertenausweis",
       "source_file": "articles/39272.json",
+      "target": "art:diskriminierungsverbot"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:schwerbehindertenausweis",
+      "source_file": "articles/39272.json",
       "target": "art:eingliederungshilfe"
     },
     {
@@ -131069,13 +131083,6 @@
       "source": "art:schwerbehindertenausweis",
       "source_file": "articles/39272.json",
       "target": "ext:www.familienratgeber.de"
-    },
-    {
-      "confidence": "EXTRACTED",
-      "relation": "references_external",
-      "source": "art:schwerbehindertenausweis",
-      "source_file": "articles/39272.json",
-      "target": "ext:www.kvjs.de"
     },
     {
       "confidence": "EXTRACTED",
@@ -135955,6 +135962,13 @@
       "source": "art:elektronischer-identitätsnachweis",
       "source_file": "articles/39286.json",
       "target": "art:postkontrolle"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:elektronischer-identitätsnachweis",
+      "source_file": "articles/39286.json",
+      "target": "art:rechtsanwalt"
     },
     {
       "confidence": "EXTRACTED",

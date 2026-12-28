@@ -8,7 +8,6 @@
   "external_links": [
     "https://www.arbeitsagentur.de/unternehmen/personalfragen/pflichten-arbeitgeber/schwerbehinderte-menschen",
     "https://www.familienratgeber.de/rechte-leistungen/schwerbehinderung",
-    "https://www.kvjs.de/inklusion-beruf/angebot-fuer-arbeitnehmer/schwerbehindertenausweis",
     "https://www.schwerbehindertenausweis.de"
   ],
   "images": [],
@@ -21,6 +20,7 @@
     "behindertenkonvention",
     "betreutes-wohnen",
     "digitale-barrierefreiheit",
+    "diskriminierungsverbot",
     "eingliederungshilfe",
     "elektronische-patientenakte",
     "elektronischer-identitätsnachweis",
@@ -82,7 +82,7 @@
     }
   ],
   "pageid": 39272,
-  "revid": 66989,
+  "revid": 67021,
   "sections": [
     {
       "decisions": [],
@@ -130,7 +130,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Vulnerabilität, Elektronische Patientenakte, Notfalldaten\n- Eingliederungshilfe, Assistenzleistungen, Gemeinwohlorientierung\n- Vertretung gegenüber Behörden\n- Personalausweis, elektronischer Identitätsnachweis, Personenstand\n- Vertrauensperson\n- Unterstützungspflicht\n- Digitale Barrierefreiheit, Nutzungspflicht\n- Inklusionsbetrieb, Anzeigepflicht, Arbeitsvertrag, Arbeitsunfall, Rente\n- Werkstatt für behinderte Menschen\n- Behindertenkonvention der Vereinten Nationen (UN)\n- Ausländer\n- Haager Übereinkommen\n- Altenheim\n- Betreutes Wohnen\n- Wohn- und Betreuungsvertragsgesetz"
+      "text": "- Vulnerabilität, Elektronische Patientenakte, Notfalldaten\n- Eingliederungshilfe, Assistenzleistungen, Gemeinwohlorientierung\n- Vertretung gegenüber Behörden\n- Personalausweis, elektronischer Identitätsnachweis, Personenstand\n- Vertrauensperson\n- Unterstützungspflicht, Diskriminierungsverbot\n- Digitale Barrierefreiheit, Nutzungspflicht\n- Inklusionsbetrieb, Anzeigepflicht, Arbeitsvertrag, Arbeitsunfall, Rente\n- Werkstatt für behinderte Menschen\n- Behindertenkonvention der Vereinten Nationen (UN)\n- Ausländer\n- Haager Übereinkommen\n- Altenheim\n- Betreutes Wohnen\n- Wohn- und Betreuungsvertragsgesetz"
     },
     {
       "decisions": [],
@@ -138,11 +138,11 @@
       "path": [
         "Weblinks"
       ],
-      "text": "- Internetseite der Arbeitsagentur für Arbeitgeber\n- Plattform des Vereins Seh-Netz e.V. aus Gersheim\n- Informationen zur Schwerbehinderung von der \"Aktion Mensch\"\n- Informationen für Baden-Württemberg zum Schwerbehindertenausweis"
+      "text": "- Internetseite der Arbeitsagentur für Arbeitgeber\n- Plattform des Vereins Seh-Netz e.V. aus Gersheim\n- Informationen zur Schwerbehinderung von der \"Aktion Mensch\""
     }
   ],
   "slug": "schwerbehindertenausweis",
-  "timestamp": "2026-12-18T11:14:18Z",
+  "timestamp": "2026-12-28T11:36:56Z",
   "title": "Schwerbehindertenausweis",
   "wikipedia_links": []
 }

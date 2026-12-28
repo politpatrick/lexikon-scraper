@@ -323,6 +323,7 @@
     "betreuerhaftung",
     "betreuervergütung",
     "betreuungsverfahren",
+    "elektronischer-identitätsnachweis",
     "elektronisches-gerichts--und-verwaltungspostfach",
     "ergänzungsbetreuer",
     "freier-wille",
@@ -628,7 +629,7 @@
     }
   ],
   "pageid": 2237,
-  "revid": 66675,
+  "revid": 67023,
   "sections": [
     {
       "decisions": [],
@@ -810,7 +811,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrenspfleger, Rechtsprechung zum Verfahrenspfleger\n- Prozesspfleger\n- Berufsbetreuer, Ergänzungsbetreuer\n- Prozessführung, Postkontrolle\n- Rechtsprechung, Freier Wille?\n- Rechtsweg in Deutschland\n- Amtsermittlungspflicht\n- Nutzungspflicht, elektronisches Gerichts- und Verwaltungspostfach\n- Zugangsrecht zur Spielwiese"
+      "text": "- Verfahrenspfleger, Rechtsprechung zum Verfahrenspfleger\n- Prozesspfleger\n- Berufsbetreuer, Ergänzungsbetreuer\n- Prozessführung, Postkontrolle\n- Rechtsprechung, Freier Wille?\n- Rechtsweg in Deutschland\n- Amtsermittlungspflicht\n- Nutzungspflicht, elektronisches Gerichts- und Verwaltungspostfach, elektronischer Identitätsnachweis\n- Zugangsrecht zur Spielwiese"
     },
     {
       "decisions": [],
@@ -838,7 +839,7 @@
     }
   ],
   "slug": "rechtsanwalt",
-  "timestamp": "2026-10-29T13:40:26Z",
+  "timestamp": "2026-12-28T11:39:52Z",
   "title": "Rechtsanwalt",
   "wikipedia_links": []
 }
