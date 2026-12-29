@@ -86149,6 +86149,13 @@
       "relation": "links_to",
       "source": "art:schweigepflicht",
       "source_file": "articles/1937.json",
+      "target": "art:beaufsichtigung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:schweigepflicht",
+      "source_file": "articles/1937.json",
       "target": "art:behindertenkonvention"
     },
     {
@@ -86388,6 +86395,27 @@
       "source": "art:schweigepflicht",
       "source_file": "articles/1937.json",
       "target": "norm:BGB§1823@unbestimmt"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:schweigepflicht",
+      "source_file": "articles/1937.json",
+      "target": "norm:BGB§1828@unbestimmt"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:schweigepflicht",
+      "source_file": "articles/1937.json",
+      "target": "norm:BGB§630d"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:schweigepflicht",
+      "source_file": "articles/1937.json",
+      "target": "norm:BGB§630e"
     },
     {
       "confidence": "EXTRACTED",
@@ -113807,6 +113835,13 @@
       "source": "art:rechtsanwalt",
       "source_file": "articles/2237.json",
       "target": "art:berufsbetreuer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:rechtsanwalt",
+      "source_file": "articles/2237.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",
@@ -142626,6 +142661,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:prozesspfleger"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:rechtsanwalt"
     },
     {
       "confidence": "EXTRACTED",

@@ -26,6 +26,7 @@
     "assistenzleistungen",
     "aufgabenkreis",
     "ausländer",
+    "beaufsichtigung",
     "behindertenkonvention",
     "betreuerhaftung",
     "datenschutz",
@@ -89,6 +90,33 @@
     {
       "alte_fassung": false,
       "einheit": "§",
+      "fassung": "unbestimmt",
+      "gesetz": "BGB",
+      "id": "BGB§1828@unbestimmt",
+      "label": "§ 1828 BGB (alte oder neue Fassung)",
+      "nummer": "1828"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "BGB",
+      "id": "BGB§630d",
+      "label": "§ 630d BGB",
+      "nummer": "630d"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "BGB",
+      "id": "BGB§630e",
+      "label": "§ 630e BGB",
+      "nummer": "630e"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
       "fassung": null,
       "gesetz": "StGB",
       "id": "StGB§203",
@@ -142,18 +170,21 @@
     }
   ],
   "pageid": 1937,
-  "revid": 66858,
+  "revid": 67027,
   "sections": [
     {
       "decisions": [],
       "norms": [
         "BGB§1823@unbestimmt",
-        "BGB§1821@unbestimmt"
+        "BGB§1821@unbestimmt",
+        "BGB§630d",
+        "BGB§630e",
+        "BGB§1828@unbestimmt"
       ],
       "path": [
         "Funktion der gesetzlichen Vertretung"
       ],
-      "text": "Gemäß § 1823 BGB ist der Betreuer der gesetzliche Vertreter in den eingerichteten Aufgabenkreisen. Ist der Aufgabenkreis Gesundheitssorge eingerichtet, ist der Betreuer in diesem Bereich der gesetzliche Vertreter des Betroffenen. Er muss in der Regel (wenn der Patient nach ärztlicher Überzeugung nicht einwilligungsfähig ist), genauso von dem Arzt informiert werden wie der Betroffene selbst. Ist der einwilligungsfähige betreute Patient mit der Weitergabe seiner personenbezogenen Daten an den Betreuer nicht einverstanden, muss der Betreuer diesen Willen in der Regel beachten (§ 1821 Abs. 2 BGB]). Ist der Betreute aktuell einwilligungsfähig, darf der Arzt nicht ohne Zustimmung des Betreuten Informationen an den Betreuer weitergeben. Bei Einwilligungsunfähigkeit jedoch muss der Betreuer an Stelle des Betreuten in ärztliche Behandlungen einwilligen und muss dazu vom Arzt umfassend aufgeklärt werden (§§ 630d, e, 1828 BGB)."
+      "text": "Gemäß § 1823 BGB ist der Betreuer der gesetzliche Vertreter in den eingerichteten Aufgabenkreisen. Ist der Aufgabenkreis Gesundheitssorge eingerichtet, ist der Betreuer in diesem Bereich der gesetzliche Vertreter des Betroffenen. Er muss in der Regel (wenn der Patient nach ärztlicher Überzeugung nicht einwilligungsfähig ist), genauso von dem Arzt informiert werden wie der Betroffene selbst. Ist der einwilligungsfähige betreute Patient mit der Weitergabe seiner personenbezogenen Daten an den Betreuer nicht einverstanden, muss der Betreuer diesen Willen in der Regel beachten (§ 1821 Abs. 2 BGB]). Ist der Betreute aktuell einwilligungsfähig, darf der Arzt nicht ohne Zustimmung des Betreuten Informationen an den Betreuer weitergeben. Bei Einwilligungsunfähigkeit jedoch muss der Betreuer an Stelle des Betreuten in ärztliche Behandlungen einwilligen und muss dazu vom Arzt umfassend aufgeklärt werden (§ 630d, § 630e, 1828 BGB)."
     },
     {
       "decisions": [],
@@ -206,7 +237,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Datenschutz, Zugriffsrecht, unterstützte Entscheidungsfindung, Informationspflicht, Erörterungsgespräch, Mitteilungspflicht, Mitwirkungspflicht, Anzeigepflicht, Betreuerhaftung\n- Vulnerabilität, Geheimhaltungspflicht, Gesundheitsdatennutzungsgesetz, Nutzungspflicht\n- elektronische Patientenakte, e-Rezept, Assistenzleistungen\n- Vereinbarung über Begleitung und Unterstützung, Freier Wille, Verbraucherstreitbeilegung\n- Ausländer, Haager Übereinkommen, Behindertenkonvention, Gemeinwohlorientierung"
+      "text": "- Datenschutz, Zugriffsrecht, unterstützte Entscheidungsfindung, Informationspflicht, Erörterungsgespräch, Mitteilungspflicht, Mitwirkungspflicht, Anzeigepflicht, Betreuerhaftung\n- Vulnerabilität, Geheimhaltungspflicht, Gesundheitsdatennutzungsgesetz, Nutzungspflicht\n- elektronische Patientenakte, e-Rezept, Assistenzleistungen\n- Vereinbarung über Begleitung und Unterstützung, Freier Wille, Verbraucherstreitbeilegung\n- Ausländer, Haager Übereinkommen, Behindertenkonvention, Gemeinwohlorientierung\n- Rechtsanwalt, Aufsicht"
     },
     {
       "decisions": [],
@@ -228,7 +259,7 @@
     }
   ],
   "slug": "schweigepflicht",
-  "timestamp": "2026-11-10T12:48:26Z",
+  "timestamp": "2026-12-29T10:46:50Z",
   "title": "Schweigepflicht",
   "wikipedia_links": [
     "de:Datenschutz",

@@ -57,6 +57,7 @@
     "prozessfähigkeit",
     "prozessführung",
     "prozesspfleger",
+    "rechtsanwalt",
     "rechtsmittel",
     "rechtsprechung",
     "rechtsweg-in-deutschland",
@@ -181,7 +182,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 67017,
+  "revid": 67024,
   "sections": [
     {
       "decisions": [],
@@ -278,11 +279,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Behördenbetreuer, Beamte als Betreuer, Gesamtplanverfahren, Gemeinwohlorientierung, Erweiterte Unterstützung\n- Widerspruchsrecht, Mitwirkungspflicht, Anzeigepflicht\n- Diskriminierungsverbot"
+      "text": "- Verfahrensfähigkeit, Prozessfähigkeit, Forensik, Prozessführung, Aufsicht, Rechtsanwalt\n- Prozesspfleger, Verfahrenspfleger, Stundensatz, gesetzlicher Vertreter\n- Vertretung gegenüber Behörden, Behördenbetreuer, Beamte als Betreuer, Gesamtplanverfahren, Gemeinwohlorientierung, Erweiterte Unterstützung\n- Widerspruchsrecht, Mitwirkungspflicht, Anzeigepflicht\n- Diskriminierungsverbot"
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-26T10:42:04Z",
+  "timestamp": "2026-12-29T10:42:36Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

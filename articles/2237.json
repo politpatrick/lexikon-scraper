@@ -320,6 +320,7 @@
     "aufgabenkreis",
     "aufwendungsersatz",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerhaftung",
     "betreuervergütung",
     "betreuungsverfahren",
@@ -629,7 +630,7 @@
     }
   ],
   "pageid": 2237,
-  "revid": 67023,
+  "revid": 67025,
   "sections": [
     {
       "decisions": [],
@@ -811,7 +812,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Verfahrenspfleger, Rechtsprechung zum Verfahrenspfleger\n- Prozesspfleger\n- Berufsbetreuer, Ergänzungsbetreuer\n- Prozessführung, Postkontrolle\n- Rechtsprechung, Freier Wille?\n- Rechtsweg in Deutschland\n- Amtsermittlungspflicht\n- Nutzungspflicht, elektronisches Gerichts- und Verwaltungspostfach, elektronischer Identitätsnachweis\n- Zugangsrecht zur Spielwiese"
+      "text": "- Verfahrenspfleger, Rechtsprechung zum Verfahrenspfleger\n- Prozesspfleger, Besonderer Vertreter im Verwaltungsverfahren\n- Berufsbetreuer, Ergänzungsbetreuer\n- Prozessführung, Postkontrolle\n- Rechtsprechung, Freier Wille?\n- Rechtsweg in Deutschland\n- Amtsermittlungspflicht\n- Nutzungspflicht, elektronisches Gerichts- und Verwaltungspostfach, elektronischer Identitätsnachweis\n- Zugangsrecht zur Spielwiese"
     },
     {
       "decisions": [],
@@ -839,7 +840,7 @@
     }
   ],
   "slug": "rechtsanwalt",
-  "timestamp": "2026-12-28T11:39:52Z",
+  "timestamp": "2026-12-29T10:43:12Z",
   "title": "Rechtsanwalt",
   "wikipedia_links": []
 }

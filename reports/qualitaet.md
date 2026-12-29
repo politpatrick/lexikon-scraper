@@ -4,7 +4,7 @@
 
 - Artikel: 317
 - Knoten: 5220 (art: 317, cat: 30, dec: 2565, ext: 578, norm: 1730)
-- Kanten: 21018 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5220, in_category: 557, links_to: 9938, references_external: 1419, superseded_by: 68)
+- Kanten: 21024 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5223, in_category: 557, links_to: 9941, references_external: 1419, superseded_by: 68)
 - Wikipedia-Links: 1444
 - Bilder: 5
 - Tote interne Links: 15 (verschiedene Ziele: 12)
@@ -74,7 +74,7 @@ Artikel ohne eingehenden Link aus einem anderen Artikel.
 
 ## Alte und neue Fassung
 
-Zitate aus §§ 1773–1921 BGB (Reform zum 1.1.2023): alt: 449, neu: 392, unbestimmt: 684.
+Zitate aus §§ 1773–1921 BGB (Reform zum 1.1.2023): alt: 449, neu: 392, unbestimmt: 685.
 
 „unbestimmt“: Die Nummer gibt es alt und neu mit anderem Inhalt, und der Abschnitt lässt die Fassung nicht erkennen.
 
