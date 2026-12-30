@@ -3430,6 +3430,13 @@
       "relation": "references_external",
       "source": "art:baden-württemberg",
       "source_file": "articles/1519.json",
+      "target": "ext:www.berufsbetreuung.de"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "references_external",
+      "source": "art:baden-württemberg",
+      "source_file": "articles/1519.json",
       "target": "ext:www.biva.de"
     },
     {
@@ -62581,6 +62588,13 @@
       "source": "art:rechtsmittel",
       "source_file": "articles/1780.json",
       "target": "art:berufsbetreuer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:rechtsmittel",
+      "source_file": "articles/1780.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",
@@ -165813,7 +165827,7 @@
       "file_type": "concept",
       "id": "ext:www.berufsbetreuung.de",
       "label": "www.berufsbetreuung.de",
-      "source_file": "articles/1521.json"
+      "source_file": "articles/1519.json"
     },
     {
       "file_type": "concept",

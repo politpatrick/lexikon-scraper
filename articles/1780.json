@@ -730,6 +730,7 @@
     "baden-württemberg",
     "beaufsichtigung",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuer-(ehrenamt)",
     "betreuerbestellung",
     "betreuervergütung",
@@ -1247,7 +1248,7 @@
     }
   ],
   "pageid": 1780,
-  "revid": 66676,
+  "revid": 67029,
   "sections": [
     {
       "decisions": [],
@@ -1476,11 +1477,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "-Betreuungsrichter, Gerichtsbeschluss, Beaufsichtigung\n-Anregung der Betreuerbestellung\n-Rechtsverkehr in Deutschland\n-Rechtsweg in Deutschland, Gemeinwohlorientierung\n-Mahnverfahren\n-Anhörung\n-Eidesstattliche Versicherung\n-Widerspruchsrecht\n-Einstweilige Anordnung\n-Gewaltschutzanordnung\n-Grundrechte, Diskriminierungsverbot\n-ordre public, Polizeirecht, Forensik\n-Subsidiaritätsprinzip\n-Raus aus der Zwangsbetreuung (Psychiatrieerfahrene)\n-Anwaltsliste (Psychiatrieerfahrene)\n-Anwaltssuche zum Betreuungsrecht"
+      "text": "-Betreuungsrichter, Gerichtsbeschluss, Beaufsichtigung\n-Anregung der Betreuerbestellung, Besonderer Vertreter im Verwaltungsverfahren\n-Rechtsverkehr in Deutschland\n-Rechtsweg in Deutschland, Gemeinwohlorientierung\n-Mahnverfahren\n-Anhörung\n-Eidesstattliche Versicherung\n-Widerspruchsrecht\n-Einstweilige Anordnung\n-Gewaltschutzanordnung\n-Grundrechte, Diskriminierungsverbot\n-ordre public, Polizeirecht, Forensik\n-Subsidiaritätsprinzip\n-Raus aus der Zwangsbetreuung (Psychiatrieerfahrene)\n-Anwaltsliste (Psychiatrieerfahrene)\n-Anwaltssuche zum Betreuungsrecht"
     }
   ],
   "slug": "rechtsmittel",
-  "timestamp": "2026-10-29T13:41:15Z",
+  "timestamp": "2026-12-30T09:23:35Z",
   "title": "Rechtsmittel",
   "wikipedia_links": []
 }
