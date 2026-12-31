@@ -119,6 +119,24 @@
     },
     {
       "alte_fassung": false,
+      "einheit": "Art.",
+      "fassung": null,
+      "gesetz": "GG",
+      "id": "GGArt.19",
+      "label": "Art. 19 GG",
+      "nummer": "19"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "Art.",
+      "fassung": null,
+      "gesetz": "GG",
+      "id": "GGArt.2",
+      "label": "Art. 2 GG",
+      "nummer": "2"
+    },
+    {
+      "alte_fassung": false,
       "einheit": "§",
       "fassung": null,
       "gesetz": "SGB X",
@@ -134,6 +152,24 @@
       "id": "SGBX§31",
       "label": "§ 31 SGB X",
       "nummer": "31"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "SGB X",
+      "id": "SGBX§8",
+      "label": "§ 8 SGB X",
+      "nummer": "8"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "§",
+      "fassung": null,
+      "gesetz": "SGB X",
+      "id": "SGBX§9",
+      "label": "§ 9 SGB X",
+      "nummer": "9"
     },
     {
       "alte_fassung": false,
@@ -182,7 +218,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 67030,
+  "revid": 67037,
   "sections": [
     {
       "decisions": [],
@@ -260,6 +296,28 @@
       "text": "Die deutschen Verwaltungsbehörden oder Gerichte können Verwaltungsakte wieder aufheben. Man unterscheidet Rücknahme und Widerruf. Diese beiden Aufhebungen erfolgen außerhalb eines Rechtsmittelverfahrens. Die Rücknahme bezieht sich auf erkannt rechtswidrige, der Widerruf auf rechtmäßige Verwaltungsakte. Sowohl für den Betroffenen begünstigende als auch belastende Verwaltungsakte können zurückgenommen oder widerrufen werden. Dabei sind Rücknahme (zum Beispiel gemäß § 48 VwVfG) und Widerruf (zum Beispiel gemäß § 49 VwVfG) selbst Verwaltungsakte, die in den gleichen Verwaltungsverfahrensgesetzen geregelt werden."
     },
     {
+      "decisions": [],
+      "norms": [
+        "GGArt.19",
+        "GGArt.2"
+      ],
+      "path": [
+        "Rechtsschutzgarantie"
+      ],
+      "text": "Rechtsschutz in Deutschland wird als Verfahrensgrundrecht in Art. 19 Abs. 4 GG verfassungsrechtlich garantiert. Die Geltung des deutschen oder europäischen Rechts soll dadurch in allen gerichtlichen und Verwaltungsverfahren zu tatsächlicher Wirksamkeit gebracht werden. Die formell-rechtliche Bedeutung dieses Verfahrensgrundrechts entspricht der materiell-rechtlichen Bedeutung von Art. 2 Abs. 1 GG. Deshalb benötigen Menschen mit intellektueller Beeinträchtigung (mit eingeschränktem freien Willen), wenn sie weder einen Bevollmächtigten noch einen rechtlichen Betreuer haben, für die komplizierten deutschen Verwaltungsverfahren einen Besonderen Vertreter."
+    },
+    {
+      "decisions": [],
+      "norms": [
+        "SGBX§8",
+        "SGBX§9"
+      ],
+      "path": [
+        "Was ist ein Verwaltungsverfahren gemäß Sozialgesetzbuch (SGB)?"
+      ],
+      "text": "In Deutschland gilt eine nach Außen wirkende Tätigkeit der deutschen Behörden dann als Verwaltungsverfahren, wenn diese Tätigkeit auf die Prüfung der Voraussetzungen, die Vorbereitung und den Erlass eines Verwaltungsaktes oder auf den Abschluss eines öffentlich-rechtlichen Vertrages gerichtet ist. Das Verwaltungsverfahren schließt den Erlass des Verwaltungsaktes oder den Abschluss des öffentlich-rechtlichen Vertrages gemäß § 8 SGB X mit ein. Gemäß § 9 SGB X ist das deutsche Verwaltungsverfahren nicht an bestimmte Formen gebunden, solange es dafür keine besonderen Rechtsvorschriften gibt. Allgemein gilt aber, dass die deutschen Sozialverwaltungsverfahren einfach, zweckmäßig und zügig durchzuführen sein sollten."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -283,7 +341,7 @@
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-30T09:24:50Z",
+  "timestamp": "2026-12-31T12:23:12Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

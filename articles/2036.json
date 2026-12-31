@@ -25,6 +25,7 @@
     "behördenbetreuer",
     "beratung",
     "berlin",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerbestellung",
     "betreuervergütung",
     "betreuungsarbeitsgemeinschaft",
@@ -136,7 +137,7 @@
     }
   ],
   "pageid": 2036,
-  "revid": 66906,
+  "revid": 67034,
   "sections": [
     {
       "decisions": [],
@@ -201,11 +202,11 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Betreuungsgesetz, Betreuungsrichter, Gerichtsbeschluss, Rechtspfleger, Umgangsbestimmung, Grundrechte, Prozessfähigkeit, Verfahrensfähigkeit, Arztzeugnis, Erörterungsgespräch, FamFG, Anzeigepflicht; Elektronisches Gerichts- und Verwaltungspostfach, Nutzungspflicht\n- Genehmigungspflichten, Dokumentationspflicht, Gerichtskosten, Forensik, einstweilige Anordnung\n- Aufgabenkreis des Betreuers, Anfangsgespräch\n- Auskunftspflicht, Betreuungsverfügung\n- Kindschaftsrecht\n- Betreuungsarbeitsgemeinschaft, Unfallversicherung"
+      "text": "- Betreuungsgesetz, Betreuungsrichter, Gerichtsbeschluss, Rechtspfleger, Umgangsbestimmung, Grundrechte, Prozessfähigkeit, Verfahrensfähigkeit, Arztzeugnis, Erörterungsgespräch, FamFG, Anzeigepflicht; Elektronisches Gerichts- und Verwaltungspostfach, Nutzungspflicht\n- Genehmigungspflichten, Dokumentationspflicht, Gerichtskosten, Forensik, einstweilige Anordnung\n- Aufgabenkreis des Betreuers, Anfangsgespräch\n- Auskunftspflicht, Betreuungsverfügung\n- Kindschaftsrecht\n- Betreuungsarbeitsgemeinschaft, Unfallversicherung\n- Besonderer Vertreter im Verwaltungsverfahren, Aufsicht"
     }
   ],
   "slug": "betreuungsgericht",
-  "timestamp": "2026-11-19T10:49:37Z",
+  "timestamp": "2026-12-31T09:25:44Z",
   "title": "Betreuungsgericht",
   "wikipedia_links": [
     "de:Amtsgericht",

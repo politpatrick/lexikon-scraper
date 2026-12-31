@@ -8211,6 +8211,13 @@
       "relation": "links_to",
       "source": "art:einstweilige-anordnung",
       "source_file": "articles/1553.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:einstweilige-anordnung",
+      "source_file": "articles/1553.json",
       "target": "art:betreuerbestellung"
     },
     {
@@ -10690,6 +10697,13 @@
       "source": "art:freier-wille",
       "source_file": "articles/1570.json",
       "target": "art:aufhebung-der-betreuung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:freier-wille",
+      "source_file": "articles/1570.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",
@@ -89565,6 +89579,13 @@
       "relation": "links_to",
       "source": "art:betreuungsgericht",
       "source_file": "articles/2036.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:betreuungsgericht",
+      "source_file": "articles/2036.json",
       "target": "art:betreuerbestellung"
     },
     {
@@ -142814,6 +142835,20 @@
       "relation": "cites_norm",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "norm:GGArt.19"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:GGArt.2"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "norm:SGBX§15"
     },
     {
@@ -142822,6 +142857,20 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "norm:SGBX§31"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:SGBX§8"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:SGBX§9"
     },
     {
       "confidence": "EXTRACTED",
@@ -176763,9 +176812,21 @@
     },
     {
       "file_type": "concept",
+      "id": "norm:SGBX§8",
+      "label": "§ 8 SGB X",
+      "source_file": "articles/39311.json"
+    },
+    {
+      "file_type": "concept",
       "id": "norm:SGBX§88",
       "label": "§ 88 SGB X",
       "source_file": "articles/39284.json"
+    },
+    {
+      "file_type": "concept",
+      "id": "norm:SGBX§9",
+      "label": "§ 9 SGB X",
+      "source_file": "articles/39311.json"
     },
     {
       "file_type": "concept",

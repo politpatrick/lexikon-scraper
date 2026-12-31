@@ -3,8 +3,8 @@
 ## Kennzahlen
 
 - Artikel: 317
-- Knoten: 5220 (art: 317, cat: 30, dec: 2565, ext: 578, norm: 1730)
-- Kanten: 21026 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5223, in_category: 557, links_to: 9942, references_external: 1420, superseded_by: 68)
+- Knoten: 5222 (art: 317, cat: 30, dec: 2565, ext: 578, norm: 1732)
+- Kanten: 21033 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5227, in_category: 557, links_to: 9945, references_external: 1420, superseded_by: 68)
 - Wikipedia-Links: 1444
 - Bilder: 5
 - Tote interne Links: 15 (verschiedene Ziele: 12)
@@ -17,7 +17,7 @@ Artikel ohne eingehenden Link aus einem anderen Artikel.
 
 ## Meistzitierte Normen
 
-1644 verschiedene Normen, zitiert in 274 Artikeln.
+1646 verschiedene Normen, zitiert in 274 Artikeln.
 
 | Norm | Artikel |
 |---|---|
@@ -37,8 +37,8 @@ Artikel ohne eingehenden Link aus einem anderen Artikel.
 | § 1877 BGB | 24 |
 | § 1897 BGB a.F. | 24 |
 | § 26 FamFG | 24 |
+| Art. 2 GG | 24 |
 | § 1908i BGB a.F. | 23 |
-| Art. 2 GG | 23 |
 | § 1904 BGB a.F. | 22 |
 | § 5 VBVG | 22 |
 | § 1816 BGB (alte oder neue Fassung) | 21 |

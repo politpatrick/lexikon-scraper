@@ -94,6 +94,7 @@
     "beaufsichtigung",
     "beratung",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerbestellung",
     "betreuervergütung",
     "betreuervorschlag",
@@ -333,7 +334,7 @@
     }
   ],
   "pageid": 1553,
-  "revid": 67003,
+  "revid": 67035,
   "sections": [
     {
       "decisions": [],
@@ -410,7 +411,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Rechtsweg in Deutschland, vorläufiger Betreuer, Überprüfungsfrist\n- Amtsermittlungspflicht\n- Freier Wille, Ehefähigkeit\n- Gewaltschutzanordnung, Forensik, Sozialhilfe, Rente\n- Rechtsmittel\n- Grundrechte, Diskriminierungsverbot\n- Angehörigenvertretungsrecht, Erbschaft\n- ordre public\n- Rechtspfleger, Beratung\n- Beaufsichtigung, Anhörung\n- Amtspflichtverletzung\n- Sozialpsychiatrischer Dienst, Unterbringungsverfahren, Unterbringung"
+      "text": "- Rechtsweg in Deutschland, vorläufiger Betreuer, Überprüfungsfrist\n- Amtsermittlungspflicht\n- Freier Wille, Ehefähigkeit\n- Gewaltschutzanordnung, Forensik, Sozialhilfe, Rente\n- Rechtsmittel\n- Grundrechte, Diskriminierungsverbot\n- Angehörigenvertretungsrecht, Erbschaft\n- ordre public\n- Rechtspfleger, Beratung\n- Beaufsichtigung, Anhörung, Besonderer Vertreter im Verwaltungsverfahren\n- Amtspflichtverletzung\n- Sozialpsychiatrischer Dienst, Unterbringungsverfahren, Unterbringung"
     },
     {
       "decisions": [],
@@ -422,7 +423,7 @@
     }
   ],
   "slug": "einstweilige-anordnung",
-  "timestamp": "2026-12-20T14:52:22Z",
+  "timestamp": "2026-12-31T09:31:33Z",
   "title": "Einstweilige Anordnung",
   "wikipedia_links": []
 }
