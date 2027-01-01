@@ -98,11 +98,8 @@
     "http://www.socialnet.de/rezensionen/4198.php",
     "http://www.sovd.de/fileadmin/downloads/pdf/stellungnahmen/2012-09-03-SoVD-Stellungnahme_-_Referentenentwurf_-_Gesetz_zur_Staerkung_der_Funktion_der_Betreuungsbehoerde.pdf",
     "https://btdirekt.de/betreuungs-sozialrecht/wiederbelebung-der-behoerdenbetreuung/",
-    "https://e1.pcloud.link/publink/show?code=XZ3BfLZubRBUWbTJHmb7diAFEfKuRITJiBy",
-    "https://e1.pcloud.link/publink/show?code=XZrkkYZ7auzxhfHTmVNVLD5bo0k2uwefeFy",
     "https://shop.reguvis.de/e-book/handbuch-betreuungsbehoerde-e-book/",
     "https://www.horstdeinert.de/app/download/19076239425/BtOG_Synopse_2021.pdf?t=1616863750",
-    "https://www.kvjs.de/fileadmin/dateien/soziales/btr/Zusammenarbeit-Akteure-Betreuungswesen-02_2015.pdf",
     "https://www.landkreistag.de/images/stories/themen/Senioren/170116%20DLTDSTBAGS%20berarb%20Empf%20Betreuerauswahl%20Endfassung.pdf",
     "https://www.landkreistag.de/images/stories/themen/Senioren/221201_Empfehlungen_Betreuungsbehrden.pdf",
     "https://www.landkreistag.de/images/stories/themen/Senioren/221201_Empfehlungen_zur_Anerkennung_von_Betreuungsvereinen.pdf",
@@ -125,6 +122,7 @@
     "beratung",
     "berlin",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuer-(ehrenamt)",
     "betreuerbestellung",
     "betreuerhaftung",
@@ -355,7 +353,7 @@
     }
   ],
   "pageid": 1774,
-  "revid": 66552,
+  "revid": 67042,
   "sections": [
     {
       "decisions": [],
@@ -474,7 +472,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "-Betreuungsorganisationsgesetz, Betreuungsrechtsreform, Erweiterte Unterstützung\n-Querschnittsaufgaben, Beratung, Gemeinwohlorientierung\n-Zuführung zur Unterbringung\n-Mitteilungspflicht\n-Vormundschaftsgerichtshilfe, Vorführung, Verfahrenspfleger\n-Behördenbetreuer, Tod des Betreuers, Befreiter Betreuer, Unfallversicherung\n-Beglaubigung durch Betreuungsbehörde\n-Amtspflichtverletzung\n-Amtsermittlungspflicht\n-Betreuungsarbeitsgemeinschaft, Mailingliste\n-Eingliederungshilfe, Anregung der Betreuerbestellung, Gesamtplanverfahren\n-Berufsbetreuer, Betreuungsplan\n-Grundrechte, Diskriminierungsverbot\n-Vulnerabilität\n-Selbstverwaltung der deutschen Gemeinden"
+      "text": "-Betreuungsorganisationsgesetz, Betreuungsrechtsreform, Erweiterte Unterstützung\n-Querschnittsaufgaben, Beratung, Gemeinwohlorientierung\n-Zuführung zur Unterbringung\n-Mitteilungspflicht\n-Vormundschaftsgerichtshilfe, Vorführung, Verfahrenspfleger\n-Behördenbetreuer, Tod des Betreuers, Befreiter Betreuer, Unfallversicherung\n-Beglaubigung durch Betreuungsbehörde\n-Amtspflichtverletzung\n-Amtsermittlungspflicht\n-Betreuungsarbeitsgemeinschaft, Mailingliste\n-Eingliederungshilfe, Anregung der Betreuerbestellung, Gesamtplanverfahren\n-Berufsbetreuer, Betreuungsplan, Besonderer Vertreter im Verwaltungsverfahren\n-Grundrechte, Diskriminierungsverbot\n-Vulnerabilität\n-Selbstverwaltung der deutschen Gemeinden"
     },
     {
       "decisions": [],
@@ -511,7 +509,7 @@
         "Weblinks",
         "Allgemein"
       ],
-      "text": "-Empfehlungen zur Vermittlung anderer Hilfen und zur erweiterter Unterstützung (Bagues)\n-Neufassung! Empfehlungen zur Betreuungsbehördenarbeit (Bagues)\n-Neufassung! Empfehlungen zur Anerkennung von Betreuungsvereinen (Bagues)\n-Empfehlungen zur Zusammenarbeit der Akteure des Betreuungswesens (KVJS)"
+      "text": "-Empfehlungen zur Vermittlung anderer Hilfen und zur erweiterter Unterstützung (Bagues)\n-Neufassung! Empfehlungen zur Betreuungsbehördenarbeit (Bagues)\n-Neufassung! Empfehlungen zur Anerkennung von Betreuungsvereinen (Bagues)"
     },
     {
       "decisions": [],
@@ -520,7 +518,7 @@
         "Weblinks",
         "Zur Gesetzesänderung 2023"
       ],
-      "text": "-Synopse Betreuungsbehördengesetz - Betreuungsorganisationsgesetz (BtOG, ab 2023, PDF)\n-Orientierungshilfe Orgaaufwand und Stellenbedarf bei Betreuungsbehörden (Arbeitsgruppe Deutscher Verein, PDF)\n-Tabelle dazu (XLSX)"
+      "text": "-Synopse Betreuungsbehördengesetz - Betreuungsorganisationsgesetz (BtOG, ab 2023, PDF)"
     },
     {
       "decisions": [],
@@ -551,7 +549,7 @@
     }
   ],
   "slug": "betreuungsbehörde",
-  "timestamp": "2026-10-29T09:49:07Z",
+  "timestamp": "2027-01-01T13:21:39Z",
   "title": "Betreuungsbehörde",
   "wikipedia_links": [
     "de:Arbeitsverhältnis",

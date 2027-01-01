@@ -40,6 +40,8 @@
     "beamte-als-betreuer",
     "beaufsichtigung",
     "behördenbetreuer",
+    "berufsbetreuer",
+    "betreuungsbehörde",
     "betreuungsgericht",
     "diskriminierungsverbot",
     "erweiterte-unterstützung",
@@ -61,6 +63,7 @@
     "rechtsmittel",
     "rechtsprechung",
     "rechtsweg-in-deutschland",
+    "registrierung",
     "stundensatz",
     "subsidiaritätsprinzip",
     "unterstützungspflicht",
@@ -218,7 +221,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 67037,
+  "revid": 67038,
   "sections": [
     {
       "decisions": [],
@@ -318,6 +321,22 @@
       "text": "In Deutschland gilt eine nach Außen wirkende Tätigkeit der deutschen Behörden dann als Verwaltungsverfahren, wenn diese Tätigkeit auf die Prüfung der Voraussetzungen, die Vorbereitung und den Erlass eines Verwaltungsaktes oder auf den Abschluss eines öffentlich-rechtlichen Vertrages gerichtet ist. Das Verwaltungsverfahren schließt den Erlass des Verwaltungsaktes oder den Abschluss des öffentlich-rechtlichen Vertrages gemäß § 8 SGB X mit ein. Gemäß § 9 SGB X ist das deutsche Verwaltungsverfahren nicht an bestimmte Formen gebunden, solange es dafür keine besonderen Rechtsvorschriften gibt. Allgemein gilt aber, dass die deutschen Sozialverwaltungsverfahren einfach, zweckmäßig und zügig durchzuführen sein sollten."
     },
     {
+      "decisions": [],
+      "norms": [],
+      "path": [
+        "Berufsbetreuer als Besonderer Vertreter"
+      ],
+      "text": "Das fallzuständige Betreuungsgericht hat bei Bedarf die Möglichkeit, den passenden besonderen Vertreter im Verwaltungsverfahren aus der Liste der registrierten Berufsbetreuer der Stammbehörde - mit gültiger Berufszulassung - auszuwählen."
+    },
+    {
+      "decisions": [],
+      "norms": [],
+      "path": [
+        "Rechtsanwalt als Besonderer Vertreter"
+      ],
+      "text": "Alternativ könnte auch ein Rechtsanwalt, möglichst ein Fachanwalt für Verwaltungsrecht, die vorübergehende fallbezogene Aufgabe eines besonderen Vertreters im Verwaltungsverfahren übernehmen."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -341,7 +360,7 @@
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2026-12-31T12:23:12Z",
+  "timestamp": "2027-01-01T10:53:48Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

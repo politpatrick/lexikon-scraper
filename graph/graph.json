@@ -3780,6 +3780,13 @@
       "relation": "links_to",
       "source": "art:berufsbetreuer",
       "source_file": "articles/1528.json",
+      "target": "art:beaufsichtigung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:berufsbetreuer",
+      "source_file": "articles/1528.json",
       "target": "art:befreiter-betreuer"
     },
     {
@@ -3788,6 +3795,13 @@
       "source": "art:berufsbetreuer",
       "source_file": "articles/1528.json",
       "target": "art:behördenbetreuer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:berufsbetreuer",
+      "source_file": "articles/1528.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
     },
     {
       "confidence": "EXTRACTED",
@@ -59003,6 +59017,13 @@
       "relation": "links_to",
       "source": "art:betreuungsbehörde",
       "source_file": "articles/1774.json",
+      "target": "art:besonderer-vertreter-im-verwaltungsverfahren"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:betreuungsbehörde",
+      "source_file": "articles/1774.json",
       "target": "art:betreuer-(ehrenamt)"
     },
     {
@@ -59578,13 +59599,6 @@
       "source": "art:betreuungsbehörde",
       "source_file": "articles/1774.json",
       "target": "ext:btdirekt.de"
-    },
-    {
-      "confidence": "EXTRACTED",
-      "relation": "references_external",
-      "source": "art:betreuungsbehörde",
-      "source_file": "articles/1774.json",
-      "target": "ext:e1.pcloud.link"
     },
     {
       "confidence": "EXTRACTED",
@@ -142583,6 +142597,20 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:berufsbetreuer"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:betreuungsbehörde"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:betreuungsgericht"
     },
     {
@@ -142724,6 +142752,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:rechtsweg-in-deutschland"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:registrierung"
     },
     {
       "confidence": "EXTRACTED",

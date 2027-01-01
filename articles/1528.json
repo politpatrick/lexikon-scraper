@@ -237,8 +237,10 @@
     "aufwendungsersatz",
     "ausbildung",
     "beamte-als-betreuer",
+    "beaufsichtigung",
     "befreiter-betreuer",
     "behördenbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuer-(ehrenamt)",
     "betreuerbestellung",
     "betreuerhaftung",
@@ -626,7 +628,7 @@
     }
   ],
   "pageid": 1528,
-  "revid": 66521,
+  "revid": 67039,
   "sections": [
     {
       "decisions": [],
@@ -866,7 +868,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "- Registrierung, Haftpflichtversicherung, Rechtsanwalt, Betreuervorschlag, Betreuervergütung, Stundensatz, Fortbildung für Berufsbetreuer, Vulnerabilität, Betreuungsplan, Bundesverband der Berufsbetreuer, Verband freiberuflicher Betreuer, Elektronisches Gerichts- und Verwaltungspostfach, Mitteilungspflicht, Anzeigepflicht\n- Was ist neu?\n- Spielwiese"
+      "text": "- Registrierung, Haftpflichtversicherung, Rechtsanwalt, Betreuervorschlag, Betreuervergütung, Stundensatz, Fortbildung für Berufsbetreuer, Vulnerabilität, Betreuungsplan, Bundesverband der Berufsbetreuer, Verband freiberuflicher Betreuer, Elektronisches Gerichts- und Verwaltungspostfach, Mitteilungspflicht, Anzeigepflicht\n- Was ist neu?\n- Spielwiese\n- Besonderer Vertreter im Verwaltungsverfahren, Aufsicht"
     },
     {
       "decisions": [],
@@ -922,7 +924,7 @@
     }
   ],
   "slug": "berufsbetreuer",
-  "timestamp": "2026-10-28T14:45:09Z",
+  "timestamp": "2027-01-01T10:55:24Z",
   "title": "Berufsbetreuer",
   "wikipedia_links": [
     "de:Agentur für Arbeit",
