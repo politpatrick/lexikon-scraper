@@ -4,7 +4,7 @@
 
 - Artikel: 317
 - Knoten: 5222 (art: 317, cat: 30, dec: 2565, ext: 578, norm: 1732)
-- Kanten: 21038 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5227, in_category: 557, links_to: 9951, references_external: 1419, superseded_by: 68)
+- Kanten: 21041 (ambiguous_with: 168, cites_decision: 3648, cites_norm: 5228, in_category: 557, links_to: 9954, references_external: 1418, superseded_by: 68)
 - Wikipedia-Links: 1444
 - Bilder: 5
 - Tote interne Links: 15 (verschiedene Ziele: 12)

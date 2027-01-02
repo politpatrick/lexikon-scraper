@@ -53,6 +53,7 @@
     "gesetzestexte",
     "gesetzlicher-vertreter",
     "grundrechte",
+    "haager-übereinkommen",
     "intellektuelle-beeinträchtigung",
     "mitwirkungspflicht",
     "neu",
@@ -64,6 +65,7 @@
     "rechtsprechung",
     "rechtsweg-in-deutschland",
     "registrierung",
+    "sachsen",
     "stundensatz",
     "subsidiaritätsprinzip",
     "unterstützungspflicht",
@@ -119,6 +121,15 @@
       "id": "FamFG§70",
       "label": "§ 70 FamFG",
       "nummer": "70"
+    },
+    {
+      "alte_fassung": false,
+      "einheit": "Art.",
+      "fassung": null,
+      "gesetz": "GG",
+      "id": "GGArt.1",
+      "label": "Art. 1 GG",
+      "nummer": "1"
     },
     {
       "alte_fassung": false,
@@ -221,7 +232,7 @@
     }
   ],
   "pageid": 39311,
-  "revid": 67038,
+  "revid": 67047,
   "sections": [
     {
       "decisions": [],
@@ -250,7 +261,7 @@
       "path": [
         "Verwaltungsverfahrensgesetz (VwVfG)"
       ],
-      "text": "Das bundesdeutsche Verwaltungsverfahrensgesetz vom 25. Mai 1976 prägt bis heute als „Musterentwurf“ das allgemeine Verwaltungsrecht in Deutschland - auch für die sechzehn Bundesländer, die nach diesem Muster jeweils eigene Landesverwaltungsgesetze bzw. -ordnungen erlassen haben. Das VwVfG trat am 01.01.1977 für die westlichen elf Bundesländer in Kraft, für die fünf östlichen Bundesländer erst nach der deutschen Wiedervereinigung im Jahr 1990 (siehe unter Neu). Das Bundesverwaltungsverfahrensgesetz gilt grundsätzlich für die gesamte öffentlich-rechtliche Verwaltungstätigkeit aller Bundesbehörden sowie manchmal auch für Landesbehörden zum Zweck der Vereinheitlichung der verschiedenen ungeschriebenen allgemeinen Grundsätze des Verwaltungsrechts (= Observanz) vor Ort.\n\nUnter den ungeschriebenen allgemeinen Grundsätzen des Verwaltungsrechts verstehen die Deutschen auch dasjenige Gewohnheitsrecht, das sich bei den juristischen Personen des öffentlichen Rechts länderunterschiedlich entwickelt hatte und (noch) nicht in Satzungen eingegangen ist. Historisch begründet könnten sowohl die feudalistische Observanz aus den ehemaligen Königreichen (z.B. Bayern, Preußen, Württemberg u.a.) als auch die sozialistische Observanz aus der ehemaligen DDR immer noch eine (verfassungswidrige) Rolle spielen.\n\nAls Übergangsregelung für die fünf neuen Bundesländer sah der Einigungsvertrag vor, dass das VwVfG des Bundes solange für die Ausführung von Landesrecht durch die Landesbehörden anzuwenden ist, solange noch keine eigenen Landesverwaltungsverfahrensgesetze erlassen waren. Diese Übergangsregelung war befristet bis zum 31.12.1992. Es gilt im deutschen Verwaltungsrecht wegen des Föderalismus das Subsidiaritätsprinzip, d.h. das VwVfG kommt für die Rechtsprechung nur dann zur Anwendung, wenn keine spezialgesetzlichen Regelungen als formelle Gesetze oder Rechtsverordnungen mit inhaltsgleichen oder entgegenstehenden Bestimmungen erlassen wurden."
+      "text": "Das bundesdeutsche Verwaltungsverfahrensgesetz vom 25. Mai 1976 prägt bis heute als „Musterentwurf“ das allgemeine Verwaltungsrecht in Deutschland - auch für die sechzehn Bundesländer, die nach diesem Muster jeweils eigene Landesverwaltungsgesetze bzw. -ordnungen erlassen haben. Das VwVfG trat am 01.01.1977 für die westlichen elf Bundesländer in Kraft, für die fünf östlichen Bundesländer erst nach der deutschen Wiedervereinigung im Jahr 1990 (siehe unter Neu). Das Bundesverwaltungsverfahrensgesetz gilt grundsätzlich für die gesamte öffentlich-rechtliche Verwaltungstätigkeit aller Bundesbehörden sowie manchmal auch für Landesbehörden zum Zweck der Vereinheitlichung der verschiedenen ungeschriebenen allgemeinen Grundsätze des Verwaltungsrechts (= Observanz) vor Ort.\n\nUnter den ungeschriebenen allgemeinen Grundsätzen des Verwaltungsrechts verstehen die Deutschen auch dasjenige Gewohnheitsrecht, das sich bei den juristischen Personen des öffentlichen Rechts länderunterschiedlich entwickelt hatte und (noch) nicht in Satzungen eingegangen ist. Historisch begründet könnten sowohl die feudalistische Observanz aus den ehemaligen Königreichen (z.B. Bayern, Preußen, Sachsen, Württemberg u.a.) als auch die sozialistische Observanz aus der ehemaligen DDR immer noch eine (verfassungswidrige) Rolle spielen.\n\nAls Übergangsregelung für die fünf neuen Bundesländer sah der Einigungsvertrag vor, dass das VwVfG des Bundes solange für die Ausführung von Landesrecht durch die Landesbehörden anzuwenden ist, solange noch keine eigenen Landesverwaltungsverfahrensgesetze erlassen waren. Diese Übergangsregelung war befristet bis zum 31.12.1992. Es gilt im deutschen Verwaltungsrecht wegen des Föderalismus das Subsidiaritätsprinzip, d.h. das VwVfG kommt für die Rechtsprechung nur dann zur Anwendung, wenn keine spezialgesetzlichen Regelungen als formelle Gesetze oder Rechtsverordnungen mit inhaltsgleichen oder entgegenstehenden Bestimmungen erlassen wurden."
     },
     {
       "decisions": [],
@@ -337,6 +348,17 @@
       "text": "Alternativ könnte auch ein Rechtsanwalt, möglichst ein Fachanwalt für Verwaltungsrecht, die vorübergehende fallbezogene Aufgabe eines besonderen Vertreters im Verwaltungsverfahren übernehmen."
     },
     {
+      "decisions": [],
+      "norms": [
+        "GGArt.1",
+        "GGArt.2"
+      ],
+      "path": [
+        "Subjektives öffentliches Recht"
+      ],
+      "text": "Wenn Rechtssubjekten innerhalb eines Rechtsraumes durch eine Rechtsnorm eine eigene Rechtsmacht zuerkannt wird, spricht man in der deutschsprachigen Rechtswissenschaft von subjektiven Rechten oder Rechtsansprüchen. Mit ihrer Hilfe können Rechtssubjekte bzw. Bürgerinnen und Bürger in ihrem Rechtsraum eigene Interessen verfolgen und von anderen Rechtssubjekten ein bestimmtes Tun, Dulden oder Unterlassen juristisch auf dem Rechtsweg einfordern. Ein subjektives öffentliches Recht ist die dem einzelnen Bürger und der einzelnen Bürgerin kraft Öffentlichen Rechts verliehene Rechtsmacht, vom Staat zur Verfolgung eigener Interessen ein bestimmtes Verhalten verlangen zu können.\n\nDurch das subjektive öffentliche Recht wird das Staat-Bürger-Verhältnis in Deutschland entscheidend demokratisch geprägt, denn es bringt die verfassungsrechtlich garantierte Würde und Persönlichkeit aller Menschen gemäß Art. 1 Abs. 1 GG und Art. 2 Abs. 1 GG erst zur Geltung. Ohne das subjektive öffentliche Recht wären Bürgerinnen und Bürger in Deutschland bloß Untertanen und Rechtsobjekte staatlichen Handelns - wie in absolutistischen Königreichen und in Diktaturen oder wie die entmündigten Erwachsenen früher."
+    },
+    {
       "decisions": [
         "XII ZB 285/25",
         "XII ZB 427/17"
@@ -360,7 +382,7 @@
     }
   ],
   "slug": "besonderer-vertreter-im-verwaltungsverfahren",
-  "timestamp": "2027-01-01T10:53:48Z",
+  "timestamp": "2027-01-02T10:34:30Z",
   "title": "Besonderer Vertreter im Verwaltungsverfahren",
   "wikipedia_links": []
 }

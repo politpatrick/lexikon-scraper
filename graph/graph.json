@@ -119518,6 +119518,13 @@
       "relation": "links_to",
       "source": "art:registrierung",
       "source_file": "articles/2333.json",
+      "target": "art:forensik"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:registrierung",
+      "source_file": "articles/2333.json",
       "target": "art:freier-wille"
     },
     {
@@ -120023,13 +120030,6 @@
       "source": "art:registrierung",
       "source_file": "articles/2333.json",
       "target": "ext:btdirekt.de"
-    },
-    {
-      "confidence": "EXTRACTED",
-      "relation": "references_external",
-      "source": "art:registrierung",
-      "source_file": "articles/2333.json",
-      "target": "ext:e1.pcloud.link"
     },
     {
       "confidence": "EXTRACTED",
@@ -142688,6 +142688,13 @@
       "relation": "links_to",
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
+      "target": "art:haager-übereinkommen"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
       "target": "art:intellektuelle-beeinträchtigung"
     },
     {
@@ -142759,6 +142766,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "art:registrierung"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "links_to",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "art:sachsen"
     },
     {
       "confidence": "EXTRACTED",
@@ -142864,6 +142878,13 @@
       "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
       "source_file": "articles/39311.json",
       "target": "norm:FamFG§70"
+    },
+    {
+      "confidence": "EXTRACTED",
+      "relation": "cites_norm",
+      "source": "art:besonderer-vertreter-im-verwaltungsverfahren",
+      "source_file": "articles/39311.json",
+      "target": "norm:GGArt.1"
     },
     {
       "confidence": "EXTRACTED",

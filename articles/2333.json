@@ -124,7 +124,6 @@
     "https://betroyt.de/podcast/folge-82-sachkunde-was-ein-betreuer-ab-2023-wissen-muss/",
     "https://betroyt.de/podcast/folge-95-registrierung-wer-sich-wann-bei-der-behorde-melden-muss/",
     "https://btdirekt.de/reform/verwaltungsgericht-koeln-staerkt-die-rechte-selbstaendiger-berufsbetreuer/",
-    "https://e1.pcloud.link/publink/show?code=XZlRKYZv0scuLo5KNurcPtohI7uCQxILdhy",
     "https://media.frag-den-staat.de/files/foi/98701/AnleitungzurEinholungeinerAuskunftausdemSchuldnerverzeichnis.pdf?download",
     "https://www.amazon.de/exec/obidos/ASIN/3406782531/internetsevon-21",
     "https://www.amazon.de/exec/obidos/ASIN/3802984439/internetsevon-21",
@@ -158,6 +157,7 @@
     "dokumentationspflicht",
     "elektronischer-identitätsnachweis",
     "familienverfahrensgesetz",
+    "forensik",
     "freier-wille",
     "gemeinwohlorientierung",
     "gerichtsbeschluss",
@@ -442,7 +442,7 @@
     }
   ],
   "pageid": 2333,
-  "revid": 66682,
+  "revid": 67045,
   "sections": [
     {
       "decisions": [],
@@ -617,7 +617,7 @@
       "path": [
         "Siehe auch"
       ],
-      "text": "-Kurzübersicht für Gerichte: Registrierung und Vergütungsanspruch (PDF)\n-Text der Betreuerregistrierverordnung im BGBl.\n-BdB-Infos zur Berufsregistrierung\n-Hinweise der BdB-Juristen zum Registrierverfahren\n-BGT-Materialien zur Registrierung\n-Betreuungsrechtsreform\n-Betreuerregistrierungsverordnung\n-Mitteilungspflicht\n-Dokumentationspflicht, Begleitforschung\n-Grundrechte, Personenstand, Freier Wille, Gemeinwohlorientierung\n-ordre public, Polizeirecht\n-Datenschutz\n-Was ist neu?\n-Vorsorgeregisterverordnung, Zugriffsrecht\n-elektronischer Identitätsnachweis\n-Rechtsanwalt"
+      "text": "-Text der Betreuerregistrierverordnung im BGBl.\n-BdB-Infos zur Berufsregistrierung\n-Hinweise der BdB-Juristen zum Registrierverfahren\n-BGT-Materialien zur Registrierung\n-Betreuungsrechtsreform\n-Betreuerregistrierungsverordnung\n-Mitteilungspflicht\n-Dokumentationspflicht, Begleitforschung\n-Grundrechte, Personenstand, Freier Wille, Gemeinwohlorientierung\n-ordre public, Polizeirecht, Forensik\n-Datenschutz\n-Was ist neu?\n-Vorsorgeregisterverordnung, Zugriffsrecht\n-elektronischer Identitätsnachweis\n-Rechtsanwalt"
     },
     {
       "decisions": [],
@@ -629,7 +629,7 @@
     }
   ],
   "slug": "registrierung",
-  "timestamp": "2026-10-29T13:48:59Z",
+  "timestamp": "2027-01-01T13:52:12Z",
   "title": "Registrierung",
   "wikipedia_links": [
     "de: Verwaltungsakt (Deutschland)",
